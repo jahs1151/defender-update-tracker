@@ -91,3 +91,39 @@ test("answers saved before the platform check are asked again", async () => {
   await vtLookup([{ hash: "e".repeat(64), vtResult: { found: true, checkedAt: "2026-11-27T17:00:00.000Z" } }], { key: "K", now, fetchImpl: async (u) => (seen.push(u), { status: 200, ok: true, json: async () => file(false, 1) }), sleep: async () => {} });
   assert.equal(seen.length, 1);
 });
+
+// ---- Microsoft misses: one definition (Windows file, Microsoft undetected, another engine other than Kaspersky detects) ----
+const withEngines = (results, type = "Win32 EXE") => ({ data: { attributes: { type_description: type, last_analysis_stats: { malicious: 99 }, last_analysis_results: results } } });
+const bad = { category: "malicious", result: "x" };
+const clean = { category: "undetected", result: null };
+
+test("Kaspersky alone is not a miss, and it is not counted", () => {
+  const onlyK = parseVtFile(withEngines({ Microsoft: clean, Kaspersky: bad, Other: clean }));
+  assert.equal(onlyK.gap, false);
+  assert.equal(onlyK.others, 0);
+  assert.equal(onlyK.malicious, 0);
+  assert.equal(onlyK.total, 2);
+  const plus = parseVtFile(withEngines({ Microsoft: clean, Kaspersky: bad, ESET: bad, Other: clean }));
+  assert.equal(plus.gap, true);
+  assert.equal(plus.others, 1);
+  assert.equal(plus.malicious, 1);
+  assert.equal(plus.excl, "kaspersky");
+});
+
+test("saved gap answers from before Kaspersky was excluded are asked again, others are not", async () => {
+  const fresh = "2026-11-27T17:00:00.000Z";
+  const row = (hash, vt) => ({ hash, vtResult: { found: true, platform: "windows", checkedAt: fresh, ...vt } });
+  const rows = [row("a".repeat(64), { gap: true }), row("b".repeat(64), { gap: true, excl: "kaspersky" }), row("c".repeat(64), { gap: false })];
+  const asked = [];
+  const f = async (url) => (asked.push(url.split("/").pop()), { ok: true, status: 200, json: async () => withEngines({ Microsoft: clean, ESET: bad }) });
+  const r = await vtLookup(rows, { key: "k".repeat(64), now, fetchImpl: f, sleep: async () => {} });
+  assert.deepEqual(asked, ["a".repeat(64)]);
+  assert.equal(r.rows[0].vtResult.excl, "kaspersky");
+});
+
+test("the section summary count equals the number of miss rows", async () => {
+  // Same rule collect.mjs uses for the line and the page uses for its count: rows with vtResult.gap among kept Windows rows.
+  const rows = [1, 2, 3, 4].map((i) => ({ hash: String(i).repeat(64), vtResult: parseVtFile(withEngines({ Microsoft: i === 4 ? bad : clean, ESET: i === 3 ? clean : bad })) }));
+  const count = rows.filter((r) => r.vtResult.platform !== "other" && r.vtResult.gap).length;
+  assert.equal(count, 2);
+});

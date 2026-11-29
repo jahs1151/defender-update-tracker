@@ -35,14 +35,15 @@ export function vtPlatform(attrs = {}) {
 export function parseVtFile(json) {
   const a = json?.data?.attributes || {};
   const results = a.last_analysis_results || {};
-  const engines = Object.entries(results);
+  // Kaspersky is never counted: not as a detection, and not in the engine total.
+  const engines = Object.entries(results).filter(([k]) => !/kaspersky/i.test(k));
   const bad = (r) => r && (r.category === "malicious" || r.category === "suspicious");
   const ms = results.Microsoft || null;
   const others = engines.filter(([k, r]) => k !== "Microsoft" && bad(r));
   const microsoft = bad(ms) ? ms.result || "Detected" : "";
   return {
     found: true,
-    malicious: Number(a.last_analysis_stats?.malicious || 0),
+    malicious: engines.length ? engines.filter(([, r]) => r?.category === "malicious").length : Number(a.last_analysis_stats?.malicious || 0),
     total: engines.length,
     others: others.length,
     microsoft,
@@ -52,6 +53,8 @@ export function parseVtFile(json) {
     analysedAt: a.last_analysis_date ? new Date(a.last_analysis_date * 1000).toISOString() : "",
     fileType: a.type_description || "",
     platform: vtPlatform(a),
+    // Marks answers that already leave Kaspersky out; older saved answers are asked again (see vtLookup).
+    excl: "kaspersky",
   };
 }
 
@@ -75,8 +78,9 @@ export async function vtLookup(rows, { key, budget = {}, now = new Date(), maxPe
   const day = now.toISOString().slice(0, 10);
   const b = { day, used: budget.day === day ? Number(budget.used || 0) : 0 };
   const fresh = new Date(now.getTime() - VT_LIMITS.cacheHours * 3600000).toISOString();
-  // Answers saved before the platform check (no "platform" field) are asked again once.
-  const due = rows.filter((r) => !r.vtResult?.checkedAt || r.vtResult.checkedAt < fresh || r.vtResult.error || (r.vtResult.found && !r.vtResult.platform));
+  // Answers saved before the platform check (no "platform" field) are asked again once, and so are saved "gap" answers that
+  // may count Kaspersky as the only detecting engine.
+  const due = rows.filter((r) => !r.vtResult?.checkedAt || r.vtResult.checkedAt < fresh || r.vtResult.error || (r.vtResult.found && !r.vtResult.platform) || (r.vtResult.gap && r.vtResult.excl !== "kaspersky"));
   const out = new Map(rows.map((r) => [r.hash, r]));
   let status = "ok";
   let reason = "";

@@ -643,8 +643,8 @@ export async function loadPublicHashes(previous) {
     out.push(...earlier.filter((r) => !done.has(r.hash)));
     out.sort((a, b) => (b.reportedAt || "").localeCompare(a.reportedAt || ""));
     out.splice(20);
-    const gaps = out.filter((r) => r.other && !r.defender).length;
-    return ok(`${out.length} Windows hashes kept, ${out.filter((r) => r.analysed).length} analysed, ${gaps} where another scanner names it and Defender does not`, { rows: out });
+    // The count of Microsoft misses comes from VirusTotal and is added to this line by collect.mjs: one definition only.
+    return ok(`${out.length} Windows hashes kept, ${out.filter((r) => r.analysed).length} with an OTX analysis`, { rows: out });
   } catch (error) {
     return fail(error);
   }

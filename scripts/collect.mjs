@@ -295,7 +295,9 @@ async function addVirusTotal(hashes, prevData, now) {
   const kept = winRows;
   hashes.data = { ...hashes.data, rows: kept, excluded, vtStatus: res.status, vtBudget: res.budget, vtNote: vt };
   if (other.length) hashes.detail = `${hashes.detail} · ${other.length} non-Windows file${other.length === 1 ? "" : "s"} left out`;
-  hashes.detail = `${hashes.detail} · VirusTotal: ${res.status === "no-key" ? vt : `${analysed} of ${winRows.length} analysed, ${gaps} that other engines detect and Microsoft does not${vt ? ` (${vt})` : ""}`}`;
+  // One definition of a miss everywhere: Windows file, Microsoft does not detect it, and at least one other engine
+  // (Kaspersky not counted) does. The rows' "Gap" labels, the section text and this line all use r.vtResult.gap.
+  hashes.detail = `${hashes.detail} · VirusTotal: ${res.status === "no-key" ? vt : `${analysed} of ${winRows.length} analysed, ${gaps} Microsoft ${gaps === 1 ? "miss" : "misses"} (other engines detect, Microsoft does not; Kaspersky not counted)${vt ? ` (${vt})` : ""}`}`;
 }
 
 /** Detection alerts and threat coverage, from the changelog, the news, the vendor feeds and CISA KEV. */

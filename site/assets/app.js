@@ -777,15 +777,15 @@ function renderHashes() {
       ? `<div class="notice">VirusTotal key not set. Add the repository secret <code>VIRUSTOTAL_API_KEY</code> to check these hashes. The OTX column works without it.</div>`
       : !vtSet
         ? `<p class="meta">VirusTotal has not been asked yet; the next refresh does it.</p>`
-        : `<p><strong>${analysed} of ${hashes.length}</strong> analysed on VirusTotal · <strong>${gaps}</strong> that other engines detect and Microsoft does not.${d.vtStatus === "rejected" ? ` ${pill("VirusTotal rejected the key", "bad")} <span class="meta">${esc((d.vtNote || "").replace(/^VirusTotal rejected the key /, ""))}</span>` : d.vtStatus === "limited" ? ` ${pill("Rate limit reached, continuing next refresh", "warn")}` : ""}</p>`;
+        : `<p><strong>${analysed} of ${hashes.length}</strong> analysed on VirusTotal · <strong>${gaps}</strong> Microsoft ${gaps === 1 ? "miss" : "misses"}: other engines detect, Microsoft does not (Kaspersky not counted).${d.vtStatus === "rejected" ? ` ${pill("VirusTotal rejected the key", "bad")} <span class="meta">${esc((d.vtNote || "").replace(/^VirusTotal rejected the key /, ""))}</span>` : d.vtStatus === "limited" ? ` ${pill("Rate limit reached, continuing next refresh", "warn")}` : ""}</p>`;
   return `<div class="card">
-    <p>SHA-256 hashes posted publicly (TweetFeed), checked on VirusTotal and AlienVault OTX. A row marked <strong>Gap</strong> is one where other engines detect the file and Microsoft does not: a candidate to submit to Microsoft.</p>
+    <p>SHA-256 hashes posted publicly (TweetFeed), checked on VirusTotal and AlienVault OTX. A row marked <strong>Gap</strong> is a Microsoft miss: Microsoft does not detect the file and at least one other engine does (Kaspersky is not counted). It is a candidate to submit to Microsoft.</p>
     ${status}
     ${d ? (hashes.length ? `<div class="table-wrap"><table><thead><tr><th>Hash</th><th>Reported</th><th>VirusTotal</th><th>Defender (OTX)</th><th>Last checked</th><th>Links</th></tr></thead><tbody>${hashes
       .map((h) => `<tr><td class="mono" title="${esc(h.hash)}">${esc(short(h.hash))} <button type="button" class="btn small" data-copy="${esc(h.hash)}" aria-label="Copy hash">Copy</button>${h.vtResult?.fileType || h.fileType ? `<div class="meta">${esc(h.vtResult?.fileType || h.fileType)}</div>` : ""}</td>
         <td>${h.reportedAt ? esc(stamp(h.reportedAt)) : ""}${h.reporter ? `<div class="meta">${esc(h.reporter)}</div>` : ""}</td>
         <td>${vtCell(h)}</td>
-        <td>${h.defender ? esc(h.defender) : h.analysed ? pill(h.other ? "Gap" : "Not detected", h.other ? "bad" : "") : `<span class="meta">No OTX analysis</span>`}${h.other ? `<div class="meta">Other: ${esc(h.other)}</div>` : ""}</td>
+        <td>${h.defender ? esc(h.defender) : h.analysed ? pill(h.other ? "OTX gap" : "Not detected", h.other ? "bad" : "") : `<span class="meta">No OTX analysis</span>`}${h.other ? `<div class="meta">Other: ${esc(h.other)}</div>` : ""}</td>
         <td class="meta">${esc(stamp(h.vtResult?.checkedAt || h.checkedAt || sec("hashes").lastOkAt || sec("hashes").checkedAt))}</td>
         <td>${link(h.vt, "VirusTotal")} · ${link(h.otx, "OTX")}</td></tr>`)
       .join("")}</tbody></table></div>` : "<p>No Windows hashes in the feed yet.</p>") : sectionError("hashes", "The public hash feed")}
