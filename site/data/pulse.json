@@ -1,29 +1,12 @@
 {
  "schema": 4,
- "checkedAt": "2026-12-02T18:10:33.480Z",
- "contentChangedAt": "2026-12-02T18:10:33.480Z",
+ "checkedAt": "2026-12-02T20:19:04.491Z",
+ "contentChangedAt": "2026-12-02T20:19:04.491Z",
  "changes": [
   {
-   "field": "Security intelligence",
-   "kind": "changed",
-   "from": "1.463.572.0",
-   "to": "1.463.574.0"
-  },
-  {
-   "field": "mpam-fe.exe",
-   "kind": "changed",
-   "from": "1.463.572.0",
-   "to": "1.463.574.0"
-  },
-  {
-   "field": "Detection alerts",
+   "field": "Threats with no Defender detection found",
    "kind": "added",
-   "to": "Behavior:Win32/CyberStrikeAI.A!nri in 1.463.574.0 (named in The Hacker News: CyberStrikeAI)"
-  },
-  {
-   "field": "Detection alerts",
-   "kind": "added",
-   "to": "Backdoor:PowerShell/VinciRAT!AMTB in 1.463.566.0 (named in eSentire: Vinci)"
+   "to": "WhiteArmor (BleepingComputer)"
   }
  ],
  "patch": {
@@ -36,8 +19,8 @@
    "label": "Download packages (go.microsoft.com)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-updates",
    "lastModified": "",
    "detail": "3 of 3 packages resolved · file lists for 2 · offline kit platform 4.18.26100.4",
@@ -111,8 +94,8 @@
    "label": "Security intelligence page",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://www.microsoft.com/en-us/wdsi/definitions",
    "lastModified": "",
    "detail": "1.463.574.0 · engine 1.1.26100.4 · platform 4.18.26100.4",
@@ -131,8 +114,8 @@
    "label": "Platform and engine release list (Learn)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://learn.microsoft.com/en-us/defender-endpoint/msda-updates-previous-versions-technical-upgrade-support",
    "lastModified": "2026-11-17T23:39:38.000Z",
    "detail": "8 monthly releases listed, latest February 2026",
@@ -210,8 +193,8 @@
    "label": "Detection changelog",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://www.microsoft.com/en-us/wdsi/definitions/antimalware-definition-release-notes",
    "lastModified": "",
    "detail": "1.463.574.0 · 225 Windows detections · 10 versions kept",
@@ -1297,8 +1280,8 @@
    "label": "Sense (EDR sensor) build, Update Catalog",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5005292",
    "lastModified": "",
    "detail": "Latest 10.8845.26090.1016 · Current Channel (Broad) · 2 versions in the catalog · KB5005292 page names 10.8838 or later",
@@ -1498,8 +1481,8 @@
    "label": "Security Update Guide (MSRC API)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://msrc.microsoft.com/update-guide",
    "lastModified": "",
    "detail": "2026-Nov: 723 Windows CVEs, 35 Critical, 2 Defender or Intune · 2 months kept",
@@ -1508,10 +1491,6 @@
     "windowsTotal": 723,
     "critical": 35,
     "perOs": {
-     "srv2019": {
-      "total": 618,
-      "critical": 28
-     },
      "srv2025": {
       "total": 690,
       "critical": 33
@@ -1523,6 +1502,10 @@
      "win11": {
       "total": 661,
       "critical": 33
+     },
+     "srv2019": {
+      "total": 618,
+      "critical": 28
      }
     },
     "endpoint": [
@@ -1549,10 +1532,6 @@
       "windowsTotal": 723,
       "critical": 35,
       "perOs": {
-       "srv2019": {
-        "total": 618,
-        "critical": 28
-       },
        "srv2025": {
         "total": 690,
         "critical": 33
@@ -1564,6 +1543,10 @@
        "win11": {
         "total": 661,
         "critical": 33
+       },
+       "srv2019": {
+        "total": 618,
+        "critical": 28
        }
       },
       "endpoint": [
@@ -1642,8 +1625,8 @@
    "label": "CISA Known Exploited Vulnerabilities",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "lastModified": "2026-11-30T19:44:39.000Z",
    "detail": "19 Microsoft Windows or endpoint entries in 12 months · 28 CVEs of any vendor added in 14 days",
@@ -2626,8 +2609,8 @@
    "label": "Windows release health",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://learn.microsoft.com/en-us/windows/release-health/",
    "lastModified": "2026-12-01T18:07:12.000Z",
    "detail": "1 open across 5 pages",
@@ -2752,8 +2735,8 @@
    "label": "Intune what's new",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://learn.microsoft.com/en-us/intune/whats-new/",
    "lastModified": "2026-12-01T18:36:18.000Z",
    "detail": "6 weeks with 23 Windows or security items · 12 in-development items",
@@ -3019,8 +3002,8 @@
    "label": "Defender for Endpoint what's new",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
    "lastModified": "2026-11-25T23:37:19.000Z",
    "detail": "8 Windows items",
@@ -3119,8 +3102,8 @@
    "label": "News feeds",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://www.microsoft.com/en-us/security/blog/",
    "lastModified": "",
    "detail": "10 relevant headlines from 5 feeds",
@@ -3269,6 +3252,15 @@
     ],
     "threatStories": [
      {
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T19:28:48.000Z",
+      "names": [
+       "WhiteArmor"
+      ]
+     },
+     {
       "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
       "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
       "source": "The Hacker News",
@@ -3348,11 +3340,11 @@
    "label": "Reddit (via Arctic Shift)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://www.reddit.com/r/DefenderATP/",
    "lastModified": "",
-   "detail": "30 posts",
+   "detail": "1 posts (failed: r/DefenderATP, r/Intune)",
    "data": {
     "posts": [
      {
@@ -3362,248 +3354,16 @@
       "url": "https://www.reddit.com/r/sysadmin/comments/1yaucjs/m365_defender_false_positive_spam_detections_from/",
       "published": "2026-12-02T09:33:48.000Z",
       "summary": "Anybody else seeing a high number of false positive spam detections from postmaster addresses? Some are from onmicrosoft.com domains but others are typical postmaster senders. The notification could be mailbox full or recipient not found etc etc. The common factor is they get cat"
-     },
-     {
-      "id": "/r/Intune/comments/1yaiqiu/your_intune_update_rings_might_be_failing_cyber/",
-      "community": "r/Intune",
-      "title": "Your Intune update rings might be failing Cyber Essentials without you knowing (free check inside)",
-      "url": "https://www.reddit.com/r/Intune/comments/1yaiqiu/your_intune_update_rings_might_be_failing_cyber/",
-      "published": "2026-12-01T23:32:59.000Z",
-      "summary": "Since April 2026, a high or critical update not installed within 14 days is an automatic fail for Cyber Essentials. I went through the v3.3 requirements against a real Intune setup, and a few things are easy to get wrong. Update rings: it's deferral plus deadline. The 14 days run"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1ya3h95/server_2025_shows_wrong_os_version_installed_kbs/",
-      "community": "r/DefenderATP",
-      "title": "Server 2025 shows wrong OS version + installed KBs as missing in Defender portal – offboard/onboard didn't help",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1ya3h95/server_2025_shows_wrong_os_version_installed_kbs/",
-      "published": "2026-12-01T13:36:35.000Z",
-      "summary": ""
-     },
-     {
-      "id": "/r/Intune/comments/1ya2i5j/licensing_defender_for_endpoint_on_userless/",
-      "community": "r/Intune",
-      "title": "Licensing Defender for Endpoint on userless Windows 10/11 kiosk/POS devices",
-      "url": "https://www.reddit.com/r/Intune/comments/1ya2i5j/licensing_defender_for_endpoint_on_userless/",
-      "published": "2026-12-01T12:51:26.000Z",
-      "summary": "Context: A retail customer is restructuring its environment to meet NIS2 requirements. The target environment is cloud-only, based on Entra ID, Intune and Microsoft Defender, with centralized log collection in Microsoft Sentinel. One part of the project is onboarding 160 POS work"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1ya1qy0/defender_for_office_365_migration_and_missing/",
-      "community": "r/DefenderATP",
-      "title": "Defender for Office 365 migration and missing attachment rules",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1ya1qy0/defender_for_office_365_migration_and_missing/",
-      "published": "2026-12-01T12:11:41.000Z",
-      "summary": "We moved from our old email gateway to Defender for Office 365 this quarter. The admin rebuilt the policies by hand from screenshots. Most of them made it. A few file type and macro rules were \"covered by defaults\" according to the migration notes. I'm not convinced those default"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y9ejns/do_i_actually_need_a_security_provider_for_my/",
-      "community": "r/DefenderATP",
-      "title": "Do I actually need a security provider for my laptop or can I rely on MSFT Defender?",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y9ejns/do_i_actually_need_a_security_provider_for_my/",
-      "published": "2026-11-30T17:45:02.000Z",
-      "summary": ""
-     },
-     {
-      "id": "/r/Intune/comments/1y9bjbe/defender_causing_10_min_shutdown_intune_setup/",
-      "community": "r/Intune",
-      "title": "Defender causing 10 min shutdown intune setup disruption",
-      "url": "https://www.reddit.com/r/Intune/comments/1y9bjbe/defender_causing_10_min_shutdown_intune_setup/",
-      "published": "2026-11-30T15:52:43.000Z",
-      "summary": "We have intune with autopilot in our org, and when signing in a user to set up their device, after email sign in, we soon get a command pop up saying device will be shutdown in 10 minutes, caused by windows defender being pushed at same time. I am not a System admin, just a tech "
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y80gr8/built_a_dedicated_microsoft_defender_xdr_discord/",
-      "community": "r/DefenderATP",
-      "title": "Built a dedicated Microsoft Defender XDR Discord for admins & product owners — help me grow it",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y80gr8/built_a_dedicated_microsoft_defender_xdr_discord/",
-      "published": "2026-11-29T00:04:57.000Z",
-      "summary": "People keep asking for a dedicated real-time space for Microsoft Defender XDR admins and product owners without vendor spam, so I built Microsoft Defender XDR Hub . It's live with channels for MDE, MDO, MDI, MDCA, Exposure Management, Unified SecOps/Sentinel, KQL hunting, an Admi"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y6lnqj/calibre_x_windows_defender/",
-      "community": "r/DefenderATP",
-      "title": "Calibre x Windows Defender",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y6lnqj/calibre_x_windows_defender/",
-      "published": "2026-11-27T05:54:08.000Z",
-      "summary": "I have been trying to connect my Calibre Library to my jailbroken Kindle Paperwhite with Koreader. It used to work no problem and I'm not sure what update may have changed this, but it definitely has to do with Windows Defender because when I turn it off it works fine. I would li"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y5xzvw/identity_honeytoken_exclusions_still_broken_for/",
-      "community": "r/DefenderATP",
-      "title": "Identity honeytoken exclusions still broken for vuln scanners",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y5xzvw/identity_honeytoken_exclusions_still_broken_for/",
-      "published": "2026-11-26T10:28:41.000Z",
-      "summary": "Every Tuesday morning our security alert queue gets flooded with SAM-R honeytoken alerts because our vulnerability scanner service account queries the SAM database. We added global exclusions in the identity protection portal for both the scanner account and the scanner host, and"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y5v338/asr_rules_are_in_audit_mode_and_nobody_wants_to/",
-      "community": "r/DefenderATP",
-      "title": "ASR rules are in audit mode and nobody wants to flip them",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y5v338/asr_rules_are_in_audit_mode_and_nobody_wants_to/",
-      "published": "2026-11-26T07:27:32.000Z",
-      "summary": "Attack surface reduction rules have been sitting in audit on our fleet for ages because the one time someone enabled a block rule it broke a line of business app. Now leadership wants to know what we're actually protected against, and the honest answer is I don't know. I can see "
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y556jj/defender_xdr_unified_portal_the_incident/",
-      "community": "r/DefenderATP",
-      "title": "Defender XDR unified portal: the incident experience is hurting our SOC. Anyone else?",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y556jj/defender_xdr_unified_portal_the_incident/",
-      "published": "2026-11-25T11:35:37.000Z",
-      "summary": "Since moving incident work from Sentinel to the Defender XDR unified portal, our incident queue loads slowly or not at all, multi-stage incidents time out, and the investigation panel is so small analysts have to zoom to read it, while Cases and Copilot get the prime screen space"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y4trgj/highseverity_malware_alerts_for_cerdigent_showing/",
-      "community": "r/DefenderATP",
-      "title": "High-severity malware alerts for 'Cerdigent' showing up",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y4trgj/highseverity_malware_alerts_for_cerdigent_showing/",
-      "published": "2026-11-25T00:41:50.000Z",
-      "summary": "I've been inundated with alerts lately. Defender is marking two public root CAs as Trojans, but they seem harmless to me. Is anyone else experiencing this?"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y4qnui/list_of_locally_added_paths_processes_extensions/",
-      "community": "r/DefenderATP",
-      "title": "List of Locally Added Paths, Processes, Extensions or IP",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y4qnui/list_of_locally_added_paths_processes_extensions/",
-      "published": "2026-11-24T22:21:02.000Z",
-      "summary": "Hi Everyone, I am planning to enable a setting \"Disable local admin merge\" via Intune in our environment. The reason is, I don't want Defender to honor locally added paths, processes, extensions or IPs as it introduces the attack surface. The problem is, once I enforce the policy"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y2el1l/windows_defender_detected_trojanwin32wacatachml/",
-      "community": "r/DefenderATP",
-      "title": "Windows Defender detected Trojan:Win32/Wacatac.H!ml in NirSoft ChromeCacheView download - possible false positive?",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y2el1l/windows_defender_detected_trojanwin32wacatachml/",
-      "published": "2026-11-22T02:50:46.000Z",
-      "summary": ""
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y1c01l/windows_defender_offline_scan_found_regkeyvalue/",
-      "community": "r/DefenderATP",
-      "title": "Windows defender Offline scan found regkeyvalue disabled (VirTool:Win32/Defendertamperingrestore)",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y1c01l/windows_defender_offline_scan_found_regkeyvalue/",
-      "published": "2026-11-20T19:09:47.000Z",
-      "summary": "Hey so everyonce in a while I do a deep scan of my computer which persist of a Norton360 Full scan, A malwarebytes deep scan+rootkit, A Norton360 autostart scan and a Windows defender Offline scan. After the windows defender offline scan it showed me that it found something \"regk"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y0ypot/xdr_alerts/",
-      "community": "r/DefenderATP",
-      "title": "Xdr alerts",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y0ypot/xdr_alerts/",
-      "published": "2026-11-20T09:01:38.000Z",
-      "summary": "Can someone tell me the if the alerts detected from xdr ? Can be finetuned ? Or how does xdr detection works"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y01w45/software_vanishes_from_inventories/",
-      "community": "r/DefenderATP",
-      "title": "Software vanishes from inventories",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y01w45/software_vanishes_from_inventories/",
-      "published": "2026-11-19T05:52:20.000Z",
-      "summary": "Yesterday I wanted to check the installations of Azul Zulu JDK in our environment because of CVE-2026-114938. I'm pretty sure, Defender for Endpoint discovered Azul Zulu in the past and put it in the device inventories. But now? Zulu nowhere to find. Just disappeared. Not in the "
-     },
-     {
-      "id": "/r/DefenderATP/comments/1y01l5v/threat_hunting_incident_response_workflows/",
-      "community": "r/DefenderATP",
-      "title": "Threat Hunting & Incident Response Workflows",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1y01l5v/threat_hunting_incident_response_workflows/",
-      "published": "2026-11-19T05:34:07.000Z",
-      "summary": "How do people approach their IR and threat hunting workflows on a daily basis? Seems theres always a temptation for overload or losing focus!"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xztccd/isolation_from_custom_detection_rule_not_working/",
-      "community": "r/DefenderATP",
-      "title": "Isolation from custom detection rule not working",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xztccd/isolation_from_custom_detection_rule_not_working/",
-      "published": "2026-11-18T22:51:03.000Z",
-      "summary": "can I get input pls, have a simple query selecting device from array, it generates the alert but will not perform the automated action remediation actions to take devices, isolate, full. I have played with changing tables from Deviceinfo to DeviceEvents without success. all compu"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xzo7r9/storagegoogleapiscom/",
-      "community": "r/DefenderATP",
-      "title": "storage.googleapis.com",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xzo7r9/storagegoogleapiscom/",
-      "published": "2026-11-18T19:22:56.000Z",
-      "summary": "Defender marking storage.googleapis.com as trojan"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xzjch3/mpfc_enablesensorplatform_enabled_anyone_know/",
-      "community": "r/DefenderATP",
-      "title": "MpFC_EnableSensorPlatform enabled, anyone know what it is?",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xzjch3/mpfc_enablesensorplatform_enabled_anyone_know/",
-      "published": "2026-11-18T16:19:36.000Z",
-      "summary": "Can't find any docs for the following: Saw this in the operational log for defender: Old value: New value: Features\\EcsConfigs\\MpFC EnableSensorPlatform = 0x1"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xy3qic/asr_audit_rule_svchost_and/",
-      "community": "r/DefenderATP",
-      "title": "ASR Audit Rule - SVCHost and LocalServiceNoNetwork/LocalSystemNetworkRestricted",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xy3qic/asr_audit_rule_svchost_and/",
-      "published": "2026-11-16T22:45:04.000Z",
-      "summary": "Doing an audit on all ASR rules and getting hundreds of SVCHOST.exe events. Checking a few endpoint event logs and I see the below: User: NT AUTHORITY\\\\SYSTEM Path: C:\\\\Windows\\\\System32\\\\svchost.exe Process Name: C:\\\\Windows\\\\System32\\\\lsass.exe Target Commandline: C:\\\\windows\\\\"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xy34za/threat_email_database/",
-      "community": "r/DefenderATP",
-      "title": "Threat eMail Database",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xy34za/threat_email_database/",
-      "published": "2026-11-16T22:20:26.000Z",
-      "summary": ""
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xy0o8z/defender_device_discovery_ignored_guest_network/",
-      "community": "r/DefenderATP",
-      "title": "Defender Device Discovery – Ignored guest network devices still showing up with CVEs",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xy0o8z/defender_device_discovery_ignored_guest_network/",
-      "published": "2026-11-16T20:43:39.000Z",
-      "summary": "The guest network is configured as Ignored under Defender Device Discovery → Monitored networks. However, devices from this network still appear in Device Inventory with hundreds of CVEs. Using SeenBy() , I confirmed that one of these devices was discovered by our onboarded DHCP "
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xvg3ti/post_outage_checks/",
-      "community": "r/DefenderATP",
-      "title": "Post outage checks",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xvg3ti/post_outage_checks/",
-      "published": "2026-11-13T18:46:05.000Z",
-      "summary": ""
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xsi6i2/asr_rules_are_in_audit_mode_and_nobody_wants_to/",
-      "community": "r/DefenderATP",
-      "title": "ASR rules are in audit mode and nobody wants to flip them",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xsi6i2/asr_rules_are_in_audit_mode_and_nobody_wants_to/",
-      "published": "2026-11-10T09:03:41.000Z",
-      "summary": "Attack surface reduction rules have been sitting in audit on our fleet for ages because the one time someone enabled a block rule it broke a line of business app. Now leadership wants to know what we're actually protected against, and the honest answer is I don't know. I can see "
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xpmi7z/microsoft_defender_version_stürzt_ab_nur_wenn_aus/",
-      "community": "r/DefenderATP",
-      "title": "Microsoft Defender Version stürzt ab, nur (!) wenn aus Store GUI installiert",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xpmi7z/microsoft_defender_version_stürzt_ab_nur_wenn_aus/",
-      "published": "2026-11-06T19:57:44.000Z",
-      "summary": ""
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xoyw6q/reporting_analysis/",
-      "community": "r/DefenderATP",
-      "title": "Reporting & Analysis",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xoyw6q/reporting_analysis/",
-      "published": "2026-11-06T00:23:58.000Z",
-      "summary": "\\ \\ \\ TL;DR\\ \\ Currently investing a branch from a click fix chain, into \\ \\ PyMOL 3.1.9\\ \\ revealed that the application launches a hidden PowerShell to batch script chain (\\ PyMOL.bat\\ ) on user login via \\ explorer.exe\\ . This behavior is absent in PyMOL 2.6.2 . Independent do"
-     },
-     {
-      "id": "/r/DefenderATP/comments/1xomej4/storagegoogleapiscom/",
-      "community": "r/DefenderATP",
-      "title": "Storage.googleapis.com",
-      "url": "https://www.reddit.com/r/DefenderATP/comments/1xomej4/storagegoogleapiscom/",
-      "published": "2026-11-05T16:02:25.000Z",
-      "summary": "We just started receiving a handful of alerts of Defender blocking a storage.googleapis.com. Has anyone else seen this in their environment?"
      }
     ],
     "subs": [
      {
       "sub": "DefenderATP",
-      "ok": true
+      "ok": false
      },
      {
       "sub": "Intune",
-      "ok": true
+      "ok": false
      },
      {
       "sub": "sysadmin",
@@ -3616,8 +3376,8 @@
    "label": "Qualys Patch Tuesday QIDs",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://threatprotect.qualys.com/",
    "lastModified": "",
    "detail": "19 QIDs for 2026-Nov, 28 QIDs for 2026-Oct",
@@ -3713,13 +3473,31 @@
    "label": "Public hashes (TweetFeed + AlienVault OTX)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://tweetfeed.live/",
    "lastModified": "",
-   "detail": "20 Windows hashes kept, 3 with an OTX analysis · 1 non-Windows file left out · VirusTotal: 19 of 19 analysed, 14 Microsoft misses (other engines detect, Microsoft does not; Kaspersky not counted)",
+   "detail": "20 Windows hashes kept, 3 with an OTX analysis · VirusTotal: 20 of 20 analysed, 14 Microsoft misses (other engines detect, Microsoft does not; Kaspersky not counted)",
    "data": {
     "rows": [
+     {
+      "hash": "cdeccc6e7a6018a0d57420a3b52a40b2c74f583fb4cd38453e93b7421aed90cb",
+      "reportedAt": "2026-12-02T18:47:12.000Z",
+      "reporter": "skocherhan",
+      "tags": "",
+      "tweet": "https://x.com/skocherhan/status/2128199321296241112",
+      "analysed": false,
+      "fileType": "",
+      "defender": "",
+      "other": "",
+      "checkedAt": "2026-12-02T20:19:08.199Z",
+      "vt": "https://www.virustotal.com/gui/file/cdeccc6e7a6018a0d57420a3b52a40b2c74f583fb4cd38453e93b7421aed90cb",
+      "otx": "https://otx.alienvault.com/indicator/file/cdeccc6e7a6018a0d57420a3b52a40b2c74f583fb4cd38453e93b7421aed90cb",
+      "vtResult": {
+       "found": false,
+       "checkedAt": "2026-12-02T20:19:31.748Z"
+      }
+     },
      {
       "hash": "ddaf8b8e2687f130f04bc69d9ff507bd6adde10c30cf03aac26cb535d5d947ba",
       "reportedAt": "2026-12-02T15:01:27.000Z",
@@ -3730,7 +3508,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:36.753Z",
+      "checkedAt": "2026-12-02T20:19:08.339Z",
       "vt": "https://www.virustotal.com/gui/file/ddaf8b8e2687f130f04bc69d9ff507bd6adde10c30cf03aac26cb535d5d947ba",
       "otx": "https://otx.alienvault.com/indicator/file/ddaf8b8e2687f130f04bc69d9ff507bd6adde10c30cf03aac26cb535d5d947ba",
       "vtResult": {
@@ -3758,7 +3536,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:36.863Z",
+      "checkedAt": "2026-12-02T20:19:08.434Z",
       "vt": "https://www.virustotal.com/gui/file/14f58e0e6b16ce71f3f3fd33a99fa10495ca85d63937e7eaa9574dc6164e992e",
       "otx": "https://otx.alienvault.com/indicator/file/14f58e0e6b16ce71f3f3fd33a99fa10495ca85d63937e7eaa9574dc6164e992e",
       "vtResult": {
@@ -3786,7 +3564,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:36.973Z",
+      "checkedAt": "2026-12-02T20:19:08.525Z",
       "vt": "https://www.virustotal.com/gui/file/21ae6fefa1a398e83bb2bde92b1193a616a96a472ff92bd1585cfb38b592703f",
       "otx": "https://otx.alienvault.com/indicator/file/21ae6fefa1a398e83bb2bde92b1193a616a96a472ff92bd1585cfb38b592703f",
       "vtResult": {
@@ -3814,7 +3592,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:37.093Z",
+      "checkedAt": "2026-12-02T20:19:08.618Z",
       "vt": "https://www.virustotal.com/gui/file/2de1629e7c594eb0c0480bcaf1f629b2c976dfbe571e6f1cc1389cea544aa258",
       "otx": "https://otx.alienvault.com/indicator/file/2de1629e7c594eb0c0480bcaf1f629b2c976dfbe571e6f1cc1389cea544aa258",
       "vtResult": {
@@ -3842,7 +3620,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:37.197Z",
+      "checkedAt": "2026-12-02T20:19:08.720Z",
       "vt": "https://www.virustotal.com/gui/file/90cd26e84a61082dac579377ac9bb5c5da91316453241bc3e4cb2b41e89c5d85",
       "otx": "https://otx.alienvault.com/indicator/file/90cd26e84a61082dac579377ac9bb5c5da91316453241bc3e4cb2b41e89c5d85",
       "vtResult": {
@@ -3870,7 +3648,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:37.303Z",
+      "checkedAt": "2026-12-02T20:19:08.811Z",
       "vt": "https://www.virustotal.com/gui/file/573bf31de338a66d4b7891eecfff642b12beba35e515498c84e56428cbc6e79a",
       "otx": "https://otx.alienvault.com/indicator/file/573bf31de338a66d4b7891eecfff642b12beba35e515498c84e56428cbc6e79a",
       "vtResult": {
@@ -3898,7 +3676,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:37.416Z",
+      "checkedAt": "2026-12-02T20:19:08.913Z",
       "vt": "https://www.virustotal.com/gui/file/af6bdd2ffe4b345b4f71274a9406f81e4a76600c944681b00a15eba0c56b1ad0",
       "otx": "https://otx.alienvault.com/indicator/file/af6bdd2ffe4b345b4f71274a9406f81e4a76600c944681b00a15eba0c56b1ad0",
       "vtResult": {
@@ -3926,7 +3704,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:37.525Z",
+      "checkedAt": "2026-12-02T20:19:09.011Z",
       "vt": "https://www.virustotal.com/gui/file/25473c800ed58f75cd2213127f7ecb119a5b9c5c97d3a3c5f01abc05f9d0e29d",
       "otx": "https://otx.alienvault.com/indicator/file/25473c800ed58f75cd2213127f7ecb119a5b9c5c97d3a3c5f01abc05f9d0e29d",
       "vtResult": {
@@ -3954,7 +3732,7 @@
       "fileType": "PEXE · PE32 executable (GUI) Intel 80386, for MS Windows",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:37.861Z",
+      "checkedAt": "2026-12-02T20:19:09.523Z",
       "vt": "https://www.virustotal.com/gui/file/cff60a65317f5262d8d7aaefb0164c5e14aca2e77eeb4d509d764ba39eed2f30",
       "otx": "https://otx.alienvault.com/indicator/file/cff60a65317f5262d8d7aaefb0164c5e14aca2e77eeb4d509d764ba39eed2f30",
       "vtResult": {
@@ -3982,7 +3760,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:37.980Z",
+      "checkedAt": "2026-12-02T20:19:09.621Z",
       "vt": "https://www.virustotal.com/gui/file/800d54afc91faa1e577c6cf48b57ff390764397819e11c26e45d05d5fa830269",
       "otx": "https://otx.alienvault.com/indicator/file/800d54afc91faa1e577c6cf48b57ff390764397819e11c26e45d05d5fa830269",
       "vtResult": {
@@ -4010,7 +3788,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:38.095Z",
+      "checkedAt": "2026-12-02T20:19:09.719Z",
       "vt": "https://www.virustotal.com/gui/file/e57c82e103653a566c81c20d5114827ed5c5a5e9ac533b4c09bda1783997a286",
       "otx": "https://otx.alienvault.com/indicator/file/e57c82e103653a566c81c20d5114827ed5c5a5e9ac533b4c09bda1783997a286",
       "vtResult": {
@@ -4038,7 +3816,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:38.247Z",
+      "checkedAt": "2026-12-02T20:19:09.810Z",
       "vt": "https://www.virustotal.com/gui/file/1f9161b986ac0394590ce2e5bc5a1710a1f01d4a230a901987b50b5b37ed9923",
       "otx": "https://otx.alienvault.com/indicator/file/1f9161b986ac0394590ce2e5bc5a1710a1f01d4a230a901987b50b5b37ed9923",
       "vtResult": {
@@ -4066,7 +3844,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:38.356Z",
+      "checkedAt": "2026-12-02T20:19:09.899Z",
       "vt": "https://www.virustotal.com/gui/file/150c20441a09a433c4722fdd8ac39438108f5c11a647392953ebbaa53b0aa4da",
       "otx": "https://otx.alienvault.com/indicator/file/150c20441a09a433c4722fdd8ac39438108f5c11a647392953ebbaa53b0aa4da",
       "vtResult": {
@@ -4094,7 +3872,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:38.462Z",
+      "checkedAt": "2026-12-02T20:19:09.992Z",
       "vt": "https://www.virustotal.com/gui/file/c643ece35a5f4b1c6d8ab94be8b7b6249f7bc358000fe8ef285bb41ad7da551a",
       "otx": "https://otx.alienvault.com/indicator/file/c643ece35a5f4b1c6d8ab94be8b7b6249f7bc358000fe8ef285bb41ad7da551a",
       "vtResult": {
@@ -4122,7 +3900,7 @@
       "fileType": "MSI · Composite Document File V2 Document, Little Endian, Os: Windows, Version 6.2, MSI Installer, Code page: 1252, Title: Installation Database, Subject: Default, Author: ScreenConnect Software, Keywords: Default, Comments: Default, Template: Intel;1033, Revision Number: {02A0C9A6-CB4C-21E6-76A3-C49D87B916EB}, Create Time/Date: Fri Jun 13 16:52:28 2025, Last Saved Time/Date: Fri Jun 13 16:52:28 2025, Number of Pages: 200, Number of Words: 2, Name of Creating Application: Windows Installer XML Toolset (3.11.0.1701), Security: 2",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:38.784Z",
+      "checkedAt": "2026-12-02T20:19:10.588Z",
       "vt": "https://www.virustotal.com/gui/file/7f5c0aafeccd39406eafed00eb91fc89d623e9208478ed48678d327c87df9e84",
       "otx": "https://otx.alienvault.com/indicator/file/7f5c0aafeccd39406eafed00eb91fc89d623e9208478ed48678d327c87df9e84",
       "vtResult": {
@@ -4150,7 +3928,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:38.895Z",
+      "checkedAt": "2026-12-02T20:19:10.684Z",
       "vt": "https://www.virustotal.com/gui/file/7c8d61172f1fdad865a01e75c27e7acef146bd915e46bf42420f20179bb721b0",
       "otx": "https://otx.alienvault.com/indicator/file/7c8d61172f1fdad865a01e75c27e7acef146bd915e46bf42420f20179bb721b0",
       "vtResult": {
@@ -4178,7 +3956,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:39.009Z",
+      "checkedAt": "2026-12-02T20:19:10.776Z",
       "vt": "https://www.virustotal.com/gui/file/a8e55a068a5831afdf757d67067b3bb79756afc1126546ae95a33e452ce8da69",
       "otx": "https://otx.alienvault.com/indicator/file/a8e55a068a5831afdf757d67067b3bb79756afc1126546ae95a33e452ce8da69",
       "vtResult": {
@@ -4206,7 +3984,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:39.160Z",
+      "checkedAt": "2026-12-02T20:19:10.875Z",
       "vt": "https://www.virustotal.com/gui/file/b4a1adbe5f29b5b99269081b10619fb47fb6d1cf67bf3a11e582c328997c79e9",
       "otx": "https://otx.alienvault.com/indicator/file/b4a1adbe5f29b5b99269081b10619fb47fb6d1cf67bf3a11e582c328997c79e9",
       "vtResult": {
@@ -4234,7 +4012,7 @@
       "fileType": "ZIP · Zip archive data, at least v2.0 to extract",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-02T18:10:39.355Z",
+      "checkedAt": "2026-12-02T20:19:11.057Z",
       "vt": "https://www.virustotal.com/gui/file/77cf93a664941199adc06f39316cb83a9b53652bed162a85fa5014dc8dbd4add",
       "otx": "https://otx.alienvault.com/indicator/file/77cf93a664941199adc06f39316cb83a9b53652bed162a85fa5014dc8dbd4add",
       "vtResult": {
@@ -4453,7 +4231,7 @@
     "vtStatus": "ok",
     "vtBudget": {
      "day": "2026-12-02",
-     "used": 29
+     "used": 30
     },
     "vtNote": ""
    }
@@ -4462,8 +4240,8 @@
    "label": "Microsoft 365 roadmap",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://www.microsoft.com/microsoft-365/roadmap",
    "lastModified": "",
    "detail": "17 items stored, 15 for Defender for Endpoint or Intune",
@@ -4647,11 +4425,11 @@
    "label": "Vendor threat research feeds",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://unit42.paloaltonetworks.com/",
    "lastModified": "",
-   "detail": "97 posts in 30 days from 12 of 12 vendors",
+   "detail": "96 posts in 30 days from 12 of 12 vendors",
    "data": {
     "posts": [
      {
@@ -4920,6 +4698,16 @@
       ]
      },
      {
+      "title": "Java4Shell: JDK Vulnerability Exploiting a Flaw in High-Speed Base64 Processing Logic (CVE-2026-114938)",
+      "url": "https://asec.ahnlab.com/en/96686/",
+      "source": "AhnLab ASEC",
+      "published": "2026-11-19T15:00:00.000Z",
+      "summary": "Overview At approximately 6:00 a.M. On November 18, 2026 (Korea Standard Time), CVE-2026-114938, a vulnerability in Java’s standard Base64 decoder, was disclosed. Calif, the security research firm that discovered and disclosed the vulnerabi",
+      "names": [
+       "Java4Shell"
+      ]
+     },
+     {
       "title": "It hasn’t even been that long since PHP2Shell was disclosed—and now another PHP vulnerability?",
       "url": "https://asec.ahnlab.com/en/96690/",
       "source": "AhnLab ASEC",
@@ -4944,16 +4732,6 @@
       "published": "2026-11-19T15:00:00.000Z",
       "summary": "Overview Recently, the AhnLab SEcurity intelligence Center (ASEC) identified an attempt to bypass domestic security solutions using BYOVD (Bring Your Own Vulnerable Driver) in malware that disguises itself as legitimate AI tools. The malwar",
       "names": []
-     },
-     {
-      "title": "Java4Shell: JDK Vulnerability Exploiting a Flaw in High-Speed Base64 Processing Logic (CVE-2026-114938)",
-      "url": "https://asec.ahnlab.com/en/96686/",
-      "source": "AhnLab ASEC",
-      "published": "2026-11-19T15:00:00.000Z",
-      "summary": "Overview At approximately 6:00 a.M. On November 18, 2026 (Korea Standard Time), CVE-2026-114938, a vulnerability in Java’s standard Base64 decoder, was disclosed. Calif, the security research firm that discovered and disclosed the vulnerabi",
-      "names": [
-       "Java4Shell"
-      ]
      },
      {
       "title": "30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable",
@@ -5464,16 +5242,6 @@
       "published": "2026-11-02T23:00:45.000Z",
       "summary": "Unit 42 details recent threat intelligence, highlighting cyberespionage, financial extortion, and the rapid adoption of AI across offensive workflows. The post Unit 42 Threat Intelligence Highlights - Nov. 2, 2026 appeared first on Unit 42 ",
       "names": []
-     },
-     {
-      "title": "PHP2Shell: Two Critical PHP Flaws Explained",
-      "url": "https://www.esentire.com/blog/php2shell-two-critical-php-flaws-explained",
-      "source": "eSentire",
-      "published": "2026-11-02T19:13:34.000Z",
-      "summary": "Learn how the PHP2Shell vulnerability works, why PHP exposure is hard to find, and how eSentire helps you act. Talk to an eSentire Security Specialist.",
-      "names": [
-       "PHP2Shell"
-      ]
      }
     ],
     "feeds": [
@@ -5556,8 +5324,8 @@
    "label": "Detection alerts and vendor coverage (worked out from the sources above)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-02T18:10:33.480Z",
-   "lastOkAt": "2026-12-02T18:10:33.480Z",
+   "checkedAt": "2026-12-02T20:19:04.491Z",
+   "lastOkAt": "2026-12-02T20:19:04.491Z",
    "page": "https://www.microsoft.com/en-us/wdsi/threats/threat-search",
    "lastModified": "",
    "detail": "16 detection alerts · 30 threats: 9 Yes, 21 Unclear, 0 lookup failed, 0 queued · 28 KEV CVEs in 14 days · 235 changelog versions indexed (30 days)",
@@ -5577,7 +5345,7 @@
        "source": "The Hacker News",
        "published": "2026-12-02T06:22:12.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.566.0",
@@ -5593,7 +5361,7 @@
        "source": "eSentire",
        "published": "2026-11-24T15:48:39.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.566.0",
@@ -5609,7 +5377,7 @@
        "source": "Bitdefender",
        "published": "2026-11-20T16:49:31.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.565.0",
@@ -5625,7 +5393,7 @@
        "source": "Bitdefender",
        "published": "2026-11-20T16:49:31.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.555.0",
@@ -5641,7 +5409,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.555.0",
@@ -5657,7 +5425,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.555.0",
@@ -5673,7 +5441,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.553.0",
@@ -5689,7 +5457,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.553.0",
@@ -5705,7 +5473,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.553.0",
@@ -5721,7 +5489,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.503.0",
@@ -5737,7 +5505,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.500.0",
@@ -5753,7 +5521,7 @@
        "source": "The Hacker News",
        "published": "2026-11-27T11:49:34.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.500.0",
@@ -5769,7 +5537,7 @@
        "source": "The Hacker News",
        "published": "2026-11-27T11:49:34.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.497.0",
@@ -5785,7 +5553,7 @@
        "source": "BleepingComputer",
        "published": "2026-11-26T15:23:28.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.485.0",
@@ -5801,7 +5569,7 @@
        "source": "The Hacker News",
        "published": "2026-11-24T16:54:07.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "version": "1.463.485.0",
@@ -5817,7 +5585,7 @@
        "source": "BleepingComputer",
        "published": "2026-11-26T15:23:28.000Z"
       },
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      }
     ],
     "coverage": [
@@ -5848,7 +5616,7 @@
        "Backdoor:PowerShell/VinciRAT!MSR"
       ],
       "basis": "In Defender's detection changelog: Backdoor:PowerShell/VinciRAT!AMTB in security intelligence 1.463.566.0 and 3 more in the last 30 days.",
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "threat": "ShinyHunters",
@@ -5901,7 +5669,7 @@
        "Trojan:Win32/ClickFix.ZFB"
       ],
       "basis": "In Defender's detection changelog: Trojan:PowerShell/ClickFix.AT!AMTB in security intelligence 1.463.566.0 and 32 more in the last 30 days.",
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "threat": "Warden",
@@ -5916,7 +5684,7 @@
        "Trojan:Win64/WardenStealer.BZ!MTB"
       ],
       "basis": "In Defender's detection changelog: Trojan:Win32/WARDENStealer!atmn in security intelligence 1.463.553.0 and 1 more in the last 30 days.",
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "threat": "ROMULUS",
@@ -5948,7 +5716,7 @@
        "Trojan:Win32/ClickFix.ZFB"
       ],
       "basis": "In Defender's detection changelog: Trojan:PowerShell/ClickFix.AT!AMTB in security intelligence 1.463.566.0 and 32 more in the last 30 days.",
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "threat": "LegionLoader",
@@ -5965,11 +5733,11 @@
       "checkedAt": "2026-12-01T23:02:05.798Z"
      },
      {
-      "threat": "PHP2Shell",
+      "threat": "Java4Shell",
       "vendor": "AhnLab ASEC",
       "kind": "vendor",
-      "title": "It hasn’t even been that long since PHP2Shell was disclosed—and now another PHP vulnerability?",
-      "url": "https://asec.ahnlab.com/en/96690/",
+      "title": "Java4Shell: JDK Vulnerability Exploiting a Flaw in High-Speed Base64 Processing Logic (CVE-2026-114938)",
+      "url": "https://asec.ahnlab.com/en/96686/",
       "published": "2026-11-19T15:00:00.000Z",
       "coverage": "Unclear",
       "detections": [],
@@ -5977,11 +5745,11 @@
       "checkedAt": "2026-12-01T23:02:05.798Z"
      },
      {
-      "threat": "Java4Shell",
+      "threat": "PHP2Shell",
       "vendor": "AhnLab ASEC",
       "kind": "vendor",
-      "title": "Java4Shell: JDK Vulnerability Exploiting a Flaw in High-Speed Base64 Processing Logic (CVE-2026-114938)",
-      "url": "https://asec.ahnlab.com/en/96686/",
+      "title": "It hasn’t even been that long since PHP2Shell was disclosed—and now another PHP vulnerability?",
+      "url": "https://asec.ahnlab.com/en/96690/",
       "published": "2026-11-19T15:00:00.000Z",
       "coverage": "Unclear",
       "detections": [],
@@ -6110,7 +5878,7 @@
        "Trojan:Win32/Anubis.JH"
       ],
       "basis": "In Defender's detection changelog: Trojan:Win32/Anubis.JH in security intelligence 1.463.274.0.",
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "threat": "SlippyNunchucks",
@@ -6125,16 +5893,16 @@
       "checkedAt": "2026-12-01T23:02:05.798Z"
      },
      {
-      "threat": "PHP2Shell",
-      "vendor": "eSentire",
-      "kind": "vendor",
-      "title": "PHP2Shell: Two Critical PHP Flaws Explained",
-      "url": "https://www.esentire.com/blog/php2shell-two-critical-php-flaws-explained",
-      "published": "2026-11-02T19:13:34.000Z",
+      "threat": "WhiteArmor",
+      "vendor": "BleepingComputer",
+      "kind": "news",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "published": "2026-12-02T19:28:48.000Z",
       "coverage": "Unclear",
       "detections": [],
       "basis": "Microsoft's malware encyclopedia answered with no entry for this family, and the last 30 days of the changelog have none. Defender may still detect it under another name.",
-      "checkedAt": "2026-12-01T23:02:05.798Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "threat": "Django4she",
@@ -6172,7 +5940,7 @@
        "Behavior:Win32/CyberStrikeAI.A!nri"
       ],
       "basis": "In Defender's detection changelog: Behavior:Win32/CyberStrikeAI.A!nri in security intelligence 1.463.574.0.",
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "threat": "Protopterus",
@@ -6238,7 +6006,7 @@
        "Exploit:Python/CVE-2026-61500.KO!MTB"
       ],
       "coverage": "Detection found",
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "cve": "CVE-2026-120705",
@@ -6526,7 +6294,7 @@
        "Exploit:Python/CVE-2026-76466.ND!MTB"
       ],
       "coverage": "Detection found",
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "cve": "CVE-2024-10441",
@@ -6541,7 +6309,7 @@
        "Exploit:Python/CVE-2024-10441.IO!MTB"
       ],
       "coverage": "Detection found",
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "cve": "CVE-2026-40217",
@@ -6556,7 +6324,7 @@
        "Exploit:Python/CVE-2026-40217.FD!MTB"
       ],
       "coverage": "Detection found",
-      "checkedAt": "2026-12-02T18:10:33.480Z"
+      "checkedAt": "2026-12-02T20:19:04.491Z"
      },
      {
       "cve": "CVE-2026-90436",
@@ -6849,6 +6617,12 @@
       "answered": true,
       "names": [],
       "checkedAt": "2026-12-02T15:32:39.006Z",
+      "v": 3
+     },
+     "whitearmor": {
+      "answered": true,
+      "names": [],
+      "checkedAt": "2026-12-02T20:19:04.491Z",
       "v": 3
      }
     },
