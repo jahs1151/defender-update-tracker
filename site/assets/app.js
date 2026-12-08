@@ -121,6 +121,25 @@ function renderAsOf() {
   el.innerHTML = `Data as of ${esc(stamp(p.checkedAt))}${p.seed ? " · seed snapshot" : ""}`;
   el.classList.toggle("stale", age > 3 || Boolean(p.seed));
   el.title = age > 3 ? "The scheduled refresh has not run for more than 3 hours." : "";
+  renderSourceWarning(p, age);
+}
+
+/** Top-of-page line: how old the data is, and which sources failed or only partly loaded on the last refresh. */
+function renderSourceWarning(p, age) {
+  const box = document.getElementById("srcwarn");
+  if (!box) return;
+  const secs = Object.values(p.sections || {});
+  const down = secs.filter((s) => !s.ok);
+  // A source that loaded but reported failed parts, such as "(failed: r/Intune)".
+  const partial = secs.filter((s) => s.ok && /\(failed: /.test(s.detail || ""));
+  const names = (list) => list.map((s) => esc(s.label)).join("; ");
+  const lines = [];
+  if (age > 3) lines.push(`<strong>Data is ${esc(ago(p.checkedAt))} old.</strong> The scheduled refresh has not run for more than 3 hours.`);
+  if (down.length) lines.push(`<strong>${down.length} of ${secs.length} sources failed on the last refresh</strong> (${names(down)}). The page shows the last good data for ${down.some((s) => s.stale) ? "them" : "the others"}. <a href="#sources">Source health</a>`);
+  if (partial.length) lines.push(`${partial.length} source${partial.length === 1 ? "" : "s"} loaded only in part (${names(partial)}). <a href="#sources">Source health</a>`);
+  box.hidden = !lines.length;
+  box.className = lines.length ? `notice${age > 3 || down.length > 2 ? " bad" : ""}` : "";
+  box.innerHTML = lines.join("<br>");
 }
 
 // ---------- Status tab ----------

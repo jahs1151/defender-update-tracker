@@ -7,7 +7,7 @@ import { readFile, writeFile, appendFile, mkdir, readdir, unlink } from "node:fs
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import * as S from "./lib/sources.mjs";
-import { lastModifiedSeen } from "./lib/http.mjs";
+import { lastModifiedSeen, withDeadline } from "./lib/http.mjs";
 import { parseUsClock, patchWindow } from "../site/assets/time.js";
 import { diffPulse, contentKey } from "./lib/diff.mjs";
 import { mergeSenseReleases, trackSenseIssues, senseSignal } from "./lib/sense.mjs";
@@ -87,25 +87,29 @@ async function main() {
   const previous = await readPrevious();
   const checkedAt = now.toISOString();
 
-  const packages = await S.loadPackages();
+  // Every source is fetched in parallel and gets its own hard time limit (on top of the per-request timeout and
+  // retries), so one hung source is marked failed, keeps its last good data, and never stops the run.
+  const SOURCE_LIMIT_MS = 150000;
+  const guard = (label, work) => withDeadline(work, SOURCE_LIMIT_MS, label);
+  const packages = await guard("Download packages", () => S.loadPackages());
   const [intelligence, productUpdates, changelog, sense, patchTuesday, kev, knownIssues, intune, mde, news, community, hashes, roadmap, vendors] = await Promise.all([
-    S.loadIntelligence(packages.data),
-    S.loadProductUpdates(),
-    S.loadChangelog(),
-    S.loadSense(),
-    S.loadPatchTuesday(now, previous?.sections?.patchTuesday?.data),
-    S.loadKev(),
-    S.loadKnownIssues(),
-    S.loadIntune(),
-    S.loadMdeWhatsNew(),
-    S.loadNews(),
-    S.loadCommunity(),
-    S.loadPublicHashes(previous?.sections?.hashes?.data),
-    S.loadRoadmap(),
-    S.loadVendorResearch(now),
+    guard("Security intelligence page", () => S.loadIntelligence(packages.data)),
+    guard("Platform and engine release list", () => S.loadProductUpdates()),
+    guard("Detection changelog", () => S.loadChangelog()),
+    guard("Sense build", () => S.loadSense()),
+    guard("Security Update Guide", () => S.loadPatchTuesday(now, previous?.sections?.patchTuesday?.data)),
+    guard("CISA KEV", () => S.loadKev()),
+    guard("Windows release health", () => S.loadKnownIssues()),
+    guard("Intune what's new", () => S.loadIntune()),
+    guard("Defender for Endpoint what's new", () => S.loadMdeWhatsNew()),
+    guard("News feeds", () => S.loadNews()),
+    guard("Reddit", () => S.loadCommunity()),
+    guard("Public hashes", () => S.loadPublicHashes(previous?.sections?.hashes?.data)),
+    guard("Microsoft 365 roadmap", () => S.loadRoadmap()),
+    guard("Vendor threat research", () => S.loadVendorResearch(now)),
   ]);
   let builds = null;
-  const qualys = await S.loadQualys(patchTuesday.data?.month || previous?.sections?.patchTuesday?.data?.month || "", previous?.sections?.qualys?.data);
+  const qualys = await guard("Qualys Patch Tuesday QIDs", () => S.loadQualys(patchTuesday.data?.month || previous?.sections?.patchTuesday?.data?.month || "", previous?.sections?.qualys?.data));
 
   // The changelog uses the same unlabeled clock as the definitions page.
   if (changelog.ok) {
@@ -344,7 +348,10 @@ async function deriveThreats({ builds, news, vendors, kev, detIndex, previous: p
   }
 }
 
-main().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+main()
+  .catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  })
+  // Everything is written by now. Exit explicitly so a request left over from a timed-out source cannot keep the job running.
+  .finally(() => process.exit(process.exitCode || 0));

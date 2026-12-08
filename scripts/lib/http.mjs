@@ -64,3 +64,22 @@ export function errorText(error) {
   if (error && error.name === "TimeoutError") return "Timed out";
   return (error && error.message ? error.message : String(error)).slice(0, 160);
 }
+
+/**
+ * Give one source a hard time limit for the whole load (all its fetches and retries together).
+ * A source that is still running at the deadline is reported as failed, so the run always finishes
+ * and the other sources are saved, with the failed one falling back to its last good data.
+ */
+export async function withDeadline(work, ms, label = "Source") {
+  let timer;
+  const limit = new Promise((resolve) => {
+    timer = setTimeout(() => resolve({ ok: false, detail: `${label} did not finish within ${Math.round(ms / 1000)} seconds`, data: null }), ms);
+  });
+  try {
+    return await Promise.race([Promise.resolve().then(work), limit]);
+  } catch (error) {
+    return { ok: false, detail: errorText(error), data: null };
+  } finally {
+    clearTimeout(timer);
+  }
+}
