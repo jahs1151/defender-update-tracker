@@ -1,19 +1,30 @@
 {
  "schema": 4,
- "checkedAt": "2026-12-08T17:25:26.043Z",
- "contentChangedAt": "2026-12-08T17:25:26.043Z",
+ "checkedAt": "2026-12-08T18:26:12.774Z",
+ "contentChangedAt": "2026-12-08T18:26:12.774Z",
  "changes": [
-  {
-   "field": "Patch Tuesday month",
-   "kind": "changed",
-   "from": "2026-Nov",
-   "to": "2026-Dec"
-  },
   {
    "field": "Patch Tuesday Windows CVEs",
    "kind": "changed",
-   "from": "723",
-   "to": "1"
+   "from": "1",
+   "to": "798"
+  },
+  {
+   "field": "Defender or Intune CVEs",
+   "kind": "added",
+   "from": "",
+   "to": "CVE-2026-135332, CVE-2026-122511, CVE-2026-128253, CVE-2026-145700, CVE-2026-142678"
+  },
+  {
+   "field": "Open known issues",
+   "kind": "removed",
+   "from": "SQL Server linked server connections might remain open"
+  },
+  {
+   "field": "Latest headline",
+   "kind": "changed",
+   "from": "CVE-2026-72965 Windows WebClient Service Elevation of Privilege Vulnerability",
+   "to": "CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability"
   }
  ],
  "patch": {
@@ -26,8 +37,8 @@
    "label": "Download packages (go.microsoft.com)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-updates",
    "lastModified": "",
    "detail": "3 of 3 packages resolved · file lists for 2 · offline kit platform 4.18.26100.4",
@@ -101,8 +112,8 @@
    "label": "Security intelligence page",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://www.microsoft.com/en-us/wdsi/definitions",
    "lastModified": "",
    "detail": "1.463.660.0 · engine 1.1.26100.4 · platform 4.18.26100.4",
@@ -121,8 +132,8 @@
    "label": "Platform and engine release list (Learn)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://learn.microsoft.com/en-us/defender-endpoint/msda-updates-previous-versions-technical-upgrade-support",
    "lastModified": "2026-12-03T06:59:32.000Z",
    "detail": "8 monthly releases listed, latest February 2026",
@@ -200,8 +211,8 @@
    "label": "Detection changelog",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://www.microsoft.com/en-us/wdsi/definitions/antimalware-definition-release-notes",
    "lastModified": "",
    "detail": "1.463.660.0 · 126 Windows detections · 10 versions kept",
@@ -1257,8 +1268,8 @@
    "label": "Sense (EDR sensor) build, Update Catalog",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5005292",
    "lastModified": "",
    "detail": "Latest 10.8845.26090.1016 · Current Channel (Broad) · 1 version in the catalog · KB5005292 page names 10.8838 or later",
@@ -1469,58 +1480,140 @@
    "label": "Security Update Guide (MSRC API)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://msrc.microsoft.com/update-guide",
    "lastModified": "",
-   "detail": "2026-Dec: 1 Windows CVEs, 0 Critical, 0 Defender or Intune · 3 months kept",
+   "detail": "2026-Dec: 798 Windows CVEs, 65 Critical, 5 Defender or Intune · 3 months kept",
    "data": {
     "month": "2026-Dec",
-    "windowsTotal": 1,
-    "critical": 0,
+    "windowsTotal": 798,
+    "critical": 65,
     "perOs": {
      "srv2019": {
-      "total": 1,
-      "critical": 0
+      "total": 676,
+      "critical": 56
      },
      "srv2025": {
-      "total": 1,
-      "critical": 0
-     },
-     "srv2022": {
-      "total": 1,
-      "critical": 0
+      "total": 772,
+      "critical": 65
      },
      "win11": {
-      "total": 1,
-      "critical": 0
+      "total": 747,
+      "critical": 62
+     },
+     "srv2022": {
+      "total": 713,
+      "critical": 60
      }
     },
-    "endpoint": [],
+    "endpoint": [
+     {
+      "cve": "CVE-2026-135332",
+      "title": "Microsoft Defender Remote Code Execution Vulnerability",
+      "severity": "Critical",
+      "score": "9.8",
+      "released": "2026-12-08T16:00:00.000Z",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135332"
+     },
+     {
+      "cve": "CVE-2026-122511",
+      "title": "Windows Defender Application Control (WDAC) Security Feature Bypass Vulnerability",
+      "severity": "Important",
+      "score": "7.8",
+      "released": "2026-12-08T16:00:00.000Z",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122511"
+     },
+     {
+      "cve": "CVE-2026-128253",
+      "title": "Windows Defender Firewall Service Security Feature Bypass Vulnerability",
+      "severity": "Important",
+      "score": "5.9",
+      "released": "2026-12-08T16:00:00.000Z",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128253"
+     },
+     {
+      "cve": "CVE-2026-145700",
+      "title": "Microsoft Intune Remote Code Execution Vulnerability",
+      "severity": "Critical",
+      "score": "9.8",
+      "released": "2026-12-08T16:00:00.000Z",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145700"
+     },
+     {
+      "cve": "CVE-2026-142678",
+      "title": "Windows Defender Firewall Service Elevation of Privilege Vulnerability",
+      "severity": "Important",
+      "score": "7.0",
+      "released": "2026-12-08T16:00:00.000Z",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142678"
+     }
+    ],
     "months": {
      "2026-Dec": {
       "month": "2026-Dec",
-      "windowsTotal": 1,
-      "critical": 0,
+      "windowsTotal": 798,
+      "critical": 65,
       "perOs": {
        "srv2019": {
-        "total": 1,
-        "critical": 0
+        "total": 676,
+        "critical": 56
        },
        "srv2025": {
-        "total": 1,
-        "critical": 0
-       },
-       "srv2022": {
-        "total": 1,
-        "critical": 0
+        "total": 772,
+        "critical": 65
        },
        "win11": {
-        "total": 1,
-        "critical": 0
+        "total": 747,
+        "critical": 62
+       },
+       "srv2022": {
+        "total": 713,
+        "critical": 60
        }
       },
-      "endpoint": []
+      "endpoint": [
+       {
+        "cve": "CVE-2026-135332",
+        "title": "Microsoft Defender Remote Code Execution Vulnerability",
+        "severity": "Critical",
+        "score": "9.8",
+        "released": "2026-12-08T16:00:00.000Z",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135332"
+       },
+       {
+        "cve": "CVE-2026-122511",
+        "title": "Windows Defender Application Control (WDAC) Security Feature Bypass Vulnerability",
+        "severity": "Important",
+        "score": "7.8",
+        "released": "2026-12-08T16:00:00.000Z",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122511"
+       },
+       {
+        "cve": "CVE-2026-128253",
+        "title": "Windows Defender Firewall Service Security Feature Bypass Vulnerability",
+        "severity": "Important",
+        "score": "5.9",
+        "released": "2026-12-08T16:00:00.000Z",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128253"
+       },
+       {
+        "cve": "CVE-2026-145700",
+        "title": "Microsoft Intune Remote Code Execution Vulnerability",
+        "severity": "Critical",
+        "score": "9.8",
+        "released": "2026-12-08T16:00:00.000Z",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145700"
+       },
+       {
+        "cve": "CVE-2026-142678",
+        "title": "Windows Defender Firewall Service Elevation of Privilege Vulnerability",
+        "severity": "Important",
+        "score": "7.0",
+        "released": "2026-12-08T16:00:00.000Z",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142678"
+       }
+      ]
      },
      "2026-Nov": {
       "month": "2026-Nov",
@@ -1620,10 +1713,10 @@
    "label": "CISA Known Exploited Vulnerabilities",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-   "lastModified": "2026-12-07T17:52:49.000Z",
+   "lastModified": "2026-12-08T17:37:16.000Z",
    "detail": "19 Microsoft Windows or endpoint entries in 12 months · 23 CVEs of any vendor added in 14 days",
    "data": {
     "rows": [
@@ -2561,20 +2654,20 @@
    "label": "Windows release health",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://learn.microsoft.com/en-us/windows/release-health/",
-   "lastModified": "2026-12-07T18:13:56.000Z",
-   "detail": "2 open across 5 pages",
+   "lastModified": "2026-12-08T18:13:15.000Z",
+   "detail": "1 open across 5 pages",
    "data": {
     "rows": [
      {
       "id": "windows-11-25h2-windows-might-not-start-on-devices-with-old-versions-of-the-pxhlpa64-sys-driver",
       "title": "Windows might not start on devices with old versions of the PxHlpa64.sys driver",
-      "status": "Confirmed",
+      "status": "Mitigated",
       "detail": "Affected devices might restart repeatedly or open the Windows recovery screen.",
       "origin": "OS Build 26200.9818 KB5127936 2026-10-28",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5112msgdesc",
       "os": [
        "win11"
@@ -2589,10 +2682,10 @@
      {
       "id": "windows-11-25h2-sql-server-linked-server-connections-might-remain-open",
       "title": "SQL Server linked server connections might remain open",
-      "status": "Confirmed",
+      "status": "Resolved KB5135566",
       "detail": "Connections to external databases such as Oracle and PostgreSQL can accumulate over time",
       "origin": "OS Build 26200.9711 KB5127648 2026-10-13",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#3721msgdesc",
       "os": [
        "win11",
@@ -2704,8 +2797,8 @@
    "label": "Intune what's new",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://learn.microsoft.com/en-us/intune/whats-new/",
    "lastModified": "2026-12-07T18:38:40.000Z",
    "detail": "6 weeks with 23 Windows or security items · 12 in-development items",
@@ -2971,8 +3064,8 @@
    "label": "Defender for Endpoint what's new",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
    "lastModified": "2026-12-04T18:37:12.000Z",
    "detail": "8 Windows items",
@@ -3071,20 +3164,20 @@
    "label": "News feeds",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://www.microsoft.com/en-us/security/blog/",
    "lastModified": "",
-   "detail": "7 relevant headlines from 5 feeds",
+   "detail": "28 relevant headlines from 5 feeds",
    "data": {
     "items": [
      {
-      "title": "CVE-2026-72965 Windows WebClient Service Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72965",
+      "title": "CVE-2026-145698 Windows Update Stack Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
       "source": "MSRC Security Update Guide",
-      "published": "2026-11-23T16:00:00.000Z",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72965",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698",
       "os": [
        "win11",
        "srv2019",
@@ -3093,12 +3186,12 @@
       ]
      },
      {
-      "title": "CVE-2026-113817 Windows Devices Human Interface Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-113817",
+      "title": "CVE-2026-125144 Windows Isolation Session Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125144",
       "source": "MSRC Security Update Guide",
-      "published": "2026-11-19T16:00:00.000Z",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-113817",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Improper access control in Windows Isolation Session Service allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125144",
       "os": [
        "win11",
        "srv2019",
@@ -3107,12 +3200,12 @@
       ]
      },
      {
-      "title": "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918",
+      "title": "CVE-2026-109458 Windows Parental Controls Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
       "source": "MSRC Security Update Guide",
-      "published": "2026-11-19T16:00:00.000Z",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458",
       "os": [
        "win11",
        "srv2019",
@@ -3121,12 +3214,12 @@
       ]
      },
      {
-      "title": "CVE-2026-70223 Windows Console Driver Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70223",
+      "title": "CVE-2026-85937 Windows Maps Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937",
       "source": "MSRC Security Update Guide",
-      "published": "2026-11-19T16:00:00.000Z",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70223",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85937",
       "os": [
        "win11",
        "srv2019",
@@ -3135,12 +3228,12 @@
       ]
      },
      {
-      "title": "CVE-2026-83753 Windows Camera Frame Server Monitor Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83753",
+      "title": "CVE-2026-85944 Windows Maps Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944",
       "source": "MSRC Security Update Guide",
-      "published": "2026-11-19T16:00:00.000Z",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83753",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85944",
       "os": [
        "win11",
        "srv2019",
@@ -3149,12 +3242,12 @@
       ]
      },
      {
-      "title": "CVE-2026-84016 Windows EAPHost Service Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84016",
+      "title": "CVE-2026-87703 Windows Maps Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703",
       "source": "MSRC Security Update Guide",
-      "published": "2026-11-19T16:00:00.000Z",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84016",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87703",
       "os": [
        "win11",
        "srv2019",
@@ -3163,12 +3256,305 @@
       ]
      },
      {
-      "title": "CVE-2026-84020 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84020",
+      "title": "CVE-2026-125568 Microsoft Defender for Identity Denial of Service Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568",
       "source": "MSRC Security Update Guide",
-      "published": "2026-11-19T16:00:00.000Z",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84020",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Uncontrolled recursion in Microsoft Defender for Identity allows an unauthorized attacker to deny service over a network.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125568",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-134147 Windows Smart Card Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134147",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-134149 Windows Server Gateway Health Monitoring Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134149",
+      "os": [
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-134157 Windows Image Acquisition Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Image Acquisition allows an authorized attacker to elevate privileges with a physical attack.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134157",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-134158 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-134160 Windows Storage Spaces Controller Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135303 Windows Universal Plug and Play (UPnP) Device Host Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Universal Plug and Play (UPnP) Device Host allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135304 Windows iSCSI Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135305 Windows Fax and Scan Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135306 Windows iSCSI Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Access of resource using incompatible type ('type confusion') in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135308 Windows Kernel Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135308",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Heap-based buffer overflow in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135308",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135312 Windows Narrator Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Authentication bypass using an alternate path or channel in Windows Narrator allows an unauthorized attacker to elevate privileges with a physical attack.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135312",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135315 Microsoft Windows Storage Port Driver Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135315",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Out-of-bounds read in Windows Storage Port Driver allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135315",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135321 Windows File Server Resource Management Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135321",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Improper neutralization of special elements used in a command ('command injection') in Windows File Server Resource Management Service allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135321",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135322 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135322",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135322",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135326 Windows Device Association Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135326",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135326",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-135327 Windows Hyper-V Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135327",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135327",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-137222 Windows Network Diagnostics Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137222",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Network Diagnostics allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137222",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-137223 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137223",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Access Connection Manager allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137223",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-137225 Windows Background Intelligent Transfer Service (BITS) Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137225",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Use after free in Windows Background Intelligent Transfer Service (BITS) allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137225",
+      "os": [
+       "win11",
+       "srv2019",
+       "srv2022",
+       "srv2025"
+      ]
+     },
+     {
+      "title": "CVE-2026-137226 Windows Storage Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137226",
+      "source": "MSRC Security Update Guide",
+      "published": "2026-12-08T16:00:00.000Z",
+      "summary": "Incorrect check of function return value in Windows Storage allows an authorized attacker to elevate privileges locally.",
+      "id": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137226",
       "os": [
        "win11",
        "srv2019",
@@ -3259,11 +3645,11 @@
    "label": "Reddit (via Arctic Shift)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://www.reddit.com/r/DefenderATP/",
    "lastModified": "",
-   "detail": "30 posts",
+   "detail": "28 posts (failed: r/Intune)",
    "data": {
     "posts": [
      {
@@ -3273,14 +3659,6 @@
       "url": "https://www.reddit.com/r/DefenderATP/comments/1yfztt7/best_way_to_remove_and_block_quick_assist_across/",
       "published": "2026-12-08T15:20:42.000Z",
       "summary": ""
-     },
-     {
-      "id": "/r/Intune/comments/1yf5e5t/workplace_ninjas_us_2027_few_tickets_left/",
-      "community": "r/Intune",
-      "title": "Workplace Ninjas US 2027 | Few Tickets Left | Registration Ends Next Friday",
-      "url": "https://www.reddit.com/r/Intune/comments/1yf5e5t/workplace_ninjas_us_2027_few_tickets_left/",
-      "published": "2026-12-07T15:03:21.000Z",
-      "summary": "Hi Everyone, As we're now coming to a close on a very successful lead up to our event, I wanted to thank everyone who is coming. For those who haven't signed up yet, let's use up those EOY training budgets and escape the cold in January! Our ticket sales end next Friday, as thing"
      },
      {
       "id": "/r/DefenderATP/comments/1yf02ur/microsoft_defender_detects_trojanjsobfusezmtb/",
@@ -3307,14 +3685,6 @@
       "summary": "Please note this will not work unless you configure - added \"managedSourcesBehavior\": \"merge\" to the Claude server-managed settings. I have a ticket opened with Microsoft to update the documentation, also there is no visibility in the Defender UI that the runtime protection is no"
      },
      {
-      "id": "/r/Intune/comments/1ydbude/getting_md102_in_3_months_achievable/",
-      "community": "r/Intune",
-      "title": "Getting MD-102 in 3 months, achievable?",
-      "url": "https://www.reddit.com/r/Intune/comments/1ydbude/getting_md102_in_3_months_achievable/",
-      "published": "2026-12-05T07:27:03.000Z",
-      "summary": "A little backflground. I did MS 365 Administration for about 5 years, mainly for Exchange, SPO, ODB, Purview, MS Defender for 0365, Entra ID mainly for IAM. Then small knoweldge about Intune especially for MDM, MAM , APP and App configuration with Conditional Access. I am aiming "
-     },
-     {
       "id": "/r/DefenderATP/comments/1yd7rzi/enroll_servers_into_entra_for_mde/",
       "community": "r/DefenderATP",
       "title": "Enroll Servers into Entra for MDE",
@@ -3329,14 +3699,6 @@
       "url": "https://www.reddit.com/r/DefenderATP/comments/1ycm6ij/is_safe_links_enough_to_drop_proofpoint_url/",
       "published": "2026-12-04T11:46:36.000Z",
       "summary": "Hi all, I'm planning to turn off Proofpoint URL Defense for everyone and just use Safe Links. We're on E5 now and I really don't see why we're paying for both. I moved about 150 users off URL Defense a while back and switched them to Safe Links. I haven't had any issues with that"
-     },
-     {
-      "id": "/r/Intune/comments/1ycb2f4/quick_update_for_anyone_who_tried_aev_its_now_in/",
-      "community": "r/Intune",
-      "title": "Quick update for anyone who tried AEV: it's now in the Microsoft Store thanks to you all!",
-      "url": "https://www.reddit.com/r/Intune/comments/1ycb2f4/quick_update_for_anyone_who_tried_aev_its_now_in/",
-      "published": "2026-12-04T01:12:34.000Z",
-      "summary": "For anyone who hasn't come across it: AEV (Azure Estate Viewer) is a free, open-source Windows app that shows your whole Microsoft cloud estate on one screen. Microsoft 365, Entra ID, Intune, Azure and Arc servers. The idea came from a common problem. To answer \"how healthy is ou"
      },
      {
       "id": "/r/DefenderATP/comments/1yc65f2/integrating_defender_for_endpoint_in_app/",
@@ -3505,6 +3867,14 @@
       "url": "https://www.reddit.com/r/DefenderATP/comments/1xzo7r9/storagegoogleapiscom/",
       "published": "2026-11-18T19:22:56.000Z",
       "summary": "Defender marking storage.googleapis.com as trojan"
+     },
+     {
+      "id": "/r/DefenderATP/comments/1xzjch3/mpfc_enablesensorplatform_enabled_anyone_know/",
+      "community": "r/DefenderATP",
+      "title": "MpFC_EnableSensorPlatform enabled, anyone know what it is?",
+      "url": "https://www.reddit.com/r/DefenderATP/comments/1xzjch3/mpfc_enablesensorplatform_enabled_anyone_know/",
+      "published": "2026-11-18T16:19:36.000Z",
+      "summary": "Can't find any docs for the following: Saw this in the operational log for defender: Old value: New value: Features\\EcsConfigs\\MpFC EnableSensorPlatform = 0x1"
      }
     ],
     "subs": [
@@ -3514,7 +3884,7 @@
      },
      {
       "sub": "Intune",
-      "ok": true
+      "ok": false
      },
      {
       "sub": "sysadmin",
@@ -3527,8 +3897,8 @@
    "label": "Qualys Patch Tuesday QIDs",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://threatprotect.qualys.com/",
    "lastModified": "",
    "detail": "19 QIDs for 2026-Nov, 28 QIDs for 2026-Oct (not yet: 2026-Dec: No Qualys Patch Tuesday review for 2026-Dec yet)",
@@ -3624,8 +3994,8 @@
    "label": "Public hashes (TweetFeed + AlienVault OTX)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://tweetfeed.live/",
    "lastModified": "",
    "detail": "20 Windows hashes kept, 0 with an OTX analysis · VirusTotal: 20 of 20 analysed, 9 Microsoft misses (other engines detect, Microsoft does not; Kaspersky not counted)",
@@ -3641,7 +4011,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:28.408Z",
+      "checkedAt": "2026-12-08T18:26:17.466Z",
       "vt": "https://www.virustotal.com/gui/file/bc49224dcbe2d7db3828c6fd376f6cf0324f72678d117fddd3001a34c3e076bb",
       "otx": "https://otx.alienvault.com/indicator/file/bc49224dcbe2d7db3828c6fd376f6cf0324f72678d117fddd3001a34c3e076bb",
       "vtResult": {
@@ -3669,7 +4039,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:28.542Z",
+      "checkedAt": "2026-12-08T18:26:17.718Z",
       "vt": "https://www.virustotal.com/gui/file/98db6526a5ddab2a16f9812ab23519313f0d2cfbed5fb1aa2f0fc560dc3ade92",
       "otx": "https://otx.alienvault.com/indicator/file/98db6526a5ddab2a16f9812ab23519313f0d2cfbed5fb1aa2f0fc560dc3ade92",
       "vtResult": {
@@ -3697,7 +4067,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:28.619Z",
+      "checkedAt": "2026-12-08T18:26:17.770Z",
       "vt": "https://www.virustotal.com/gui/file/f4e4085e87efd86ba829c177e60d16e43568f898f9eace97bf4652c5ff3e27b3",
       "otx": "https://otx.alienvault.com/indicator/file/f4e4085e87efd86ba829c177e60d16e43568f898f9eace97bf4652c5ff3e27b3",
       "vtResult": {
@@ -3725,7 +4095,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:28.693Z",
+      "checkedAt": "2026-12-08T18:26:17.846Z",
       "vt": "https://www.virustotal.com/gui/file/aba673188bfdaef4dcee857f7f3e7cddcea4e99c2ece663460177c238ac8a293",
       "otx": "https://otx.alienvault.com/indicator/file/aba673188bfdaef4dcee857f7f3e7cddcea4e99c2ece663460177c238ac8a293",
       "vtResult": {
@@ -3753,7 +4123,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:28.770Z",
+      "checkedAt": "2026-12-08T18:26:17.897Z",
       "vt": "https://www.virustotal.com/gui/file/0fb78a18f750a0c3565f006bea279f0003280ea79f521b5233a866f73ed0a7b8",
       "otx": "https://otx.alienvault.com/indicator/file/0fb78a18f750a0c3565f006bea279f0003280ea79f521b5233a866f73ed0a7b8",
       "vtResult": {
@@ -3781,7 +4151,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:28.846Z",
+      "checkedAt": "2026-12-08T18:26:18.314Z",
       "vt": "https://www.virustotal.com/gui/file/00c04301ba5dbbe5255f31d39614ef2581af94d5bb0655c4705074c0bb9d8e5b",
       "otx": "https://otx.alienvault.com/indicator/file/00c04301ba5dbbe5255f31d39614ef2581af94d5bb0655c4705074c0bb9d8e5b",
       "vtResult": {
@@ -3809,7 +4179,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:28.920Z",
+      "checkedAt": "2026-12-08T18:26:18.365Z",
       "vt": "https://www.virustotal.com/gui/file/0a8a93b6fab493a669fcb2b4a88b47954b1b510ecb14c90e956f8405c1fa8d90",
       "otx": "https://otx.alienvault.com/indicator/file/0a8a93b6fab493a669fcb2b4a88b47954b1b510ecb14c90e956f8405c1fa8d90",
       "vtResult": {
@@ -3837,7 +4207,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:28.995Z",
+      "checkedAt": "2026-12-08T18:26:18.418Z",
       "vt": "https://www.virustotal.com/gui/file/a9523ef0e1093286f1216d651f0e01ec61954ab91430facfe50222a2eaf8b231",
       "otx": "https://otx.alienvault.com/indicator/file/a9523ef0e1093286f1216d651f0e01ec61954ab91430facfe50222a2eaf8b231",
       "vtResult": {
@@ -3855,7 +4225,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.069Z",
+      "checkedAt": "2026-12-08T18:26:18.469Z",
       "vt": "https://www.virustotal.com/gui/file/21f5dcbe9f44e6f05abb100b7be3a0dc104bddd6236786cb1e782960f32bd5e9",
       "otx": "https://otx.alienvault.com/indicator/file/21f5dcbe9f44e6f05abb100b7be3a0dc104bddd6236786cb1e782960f32bd5e9",
       "vtResult": {
@@ -3883,7 +4253,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.147Z",
+      "checkedAt": "2026-12-08T18:26:18.521Z",
       "vt": "https://www.virustotal.com/gui/file/55cef23463e998ab05ec9995f545b9e128b91e7c6cea0343eceec6abc7dea355",
       "otx": "https://otx.alienvault.com/indicator/file/55cef23463e998ab05ec9995f545b9e128b91e7c6cea0343eceec6abc7dea355",
       "vtResult": {
@@ -3911,7 +4281,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.219Z",
+      "checkedAt": "2026-12-08T18:26:18.571Z",
       "vt": "https://www.virustotal.com/gui/file/5db23b704265282d2e48e79301548c18e753173ddbe368b8cad360491bc174e8",
       "otx": "https://otx.alienvault.com/indicator/file/5db23b704265282d2e48e79301548c18e753173ddbe368b8cad360491bc174e8",
       "vtResult": {
@@ -3939,7 +4309,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.293Z",
+      "checkedAt": "2026-12-08T18:26:18.625Z",
       "vt": "https://www.virustotal.com/gui/file/ed1df55bbfb9101b28f8b0e3e3a4bab9ad584fe2e63c75c815d3d2f3307291ca",
       "otx": "https://otx.alienvault.com/indicator/file/ed1df55bbfb9101b28f8b0e3e3a4bab9ad584fe2e63c75c815d3d2f3307291ca",
       "vtResult": {
@@ -3967,7 +4337,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.366Z",
+      "checkedAt": "2026-12-08T18:26:18.676Z",
       "vt": "https://www.virustotal.com/gui/file/6a64df47c1b6dffdf7f4239dfc961d100c0393f7890343bde57c7b317264fe00",
       "otx": "https://otx.alienvault.com/indicator/file/6a64df47c1b6dffdf7f4239dfc961d100c0393f7890343bde57c7b317264fe00",
       "vtResult": {
@@ -3995,7 +4365,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.444Z",
+      "checkedAt": "2026-12-08T18:26:18.727Z",
       "vt": "https://www.virustotal.com/gui/file/4f827dd29aa477fdaafdd0367959e52c8a20d633b3595844a12e929088b47c8d",
       "otx": "https://otx.alienvault.com/indicator/file/4f827dd29aa477fdaafdd0367959e52c8a20d633b3595844a12e929088b47c8d",
       "vtResult": {
@@ -4023,7 +4393,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.531Z",
+      "checkedAt": "2026-12-08T18:26:18.779Z",
       "vt": "https://www.virustotal.com/gui/file/886554e14f13abfb254ad8f1778c2c463413e8e16f0f95f26d0dad0aadfbf494",
       "otx": "https://otx.alienvault.com/indicator/file/886554e14f13abfb254ad8f1778c2c463413e8e16f0f95f26d0dad0aadfbf494",
       "vtResult": {
@@ -4051,7 +4421,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.606Z",
+      "checkedAt": "2026-12-08T18:26:18.829Z",
       "vt": "https://www.virustotal.com/gui/file/707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee",
       "otx": "https://otx.alienvault.com/indicator/file/707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee",
       "vtResult": {
@@ -4079,7 +4449,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.683Z",
+      "checkedAt": "2026-12-08T18:26:18.881Z",
       "vt": "https://www.virustotal.com/gui/file/0948a3b9bd381078b9564ce9b278a22b2df4b9b918940224d99b08e31164fe11",
       "otx": "https://otx.alienvault.com/indicator/file/0948a3b9bd381078b9564ce9b278a22b2df4b9b918940224d99b08e31164fe11",
       "vtResult": {
@@ -4107,7 +4477,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.761Z",
+      "checkedAt": "2026-12-08T18:26:18.934Z",
       "vt": "https://www.virustotal.com/gui/file/5726b610b8df672e55f1368d32327b9c93fbe4734c3ded8307a4b4d3b927b9b1",
       "otx": "https://otx.alienvault.com/indicator/file/5726b610b8df672e55f1368d32327b9c93fbe4734c3ded8307a4b4d3b927b9b1",
       "vtResult": {
@@ -4135,7 +4505,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.835Z",
+      "checkedAt": "2026-12-08T18:26:18.987Z",
       "vt": "https://www.virustotal.com/gui/file/1142fd358615adb1348e912566794ee60f98e00304d4390a9d188d65800fa608",
       "otx": "https://otx.alienvault.com/indicator/file/1142fd358615adb1348e912566794ee60f98e00304d4390a9d188d65800fa608",
       "vtResult": {
@@ -4163,7 +4533,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-08T17:25:29.906Z",
+      "checkedAt": "2026-12-08T18:26:19.038Z",
       "vt": "https://www.virustotal.com/gui/file/a403e84d0bd6e1d27608a81f42845aaa10191a813d689a7c96e83be50b5d695e",
       "otx": "https://otx.alienvault.com/indicator/file/a403e84d0bd6e1d27608a81f42845aaa10191a813d689a7c96e83be50b5d695e",
       "vtResult": {
@@ -4576,8 +4946,8 @@
    "label": "Microsoft 365 roadmap",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://www.microsoft.com/microsoft-365/roadmap",
    "lastModified": "",
    "detail": "17 items stored, 15 for Defender for Endpoint or Intune",
@@ -4761,13 +5131,29 @@
    "label": "Vendor threat research feeds",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://unit42.paloaltonetworks.com/",
    "lastModified": "",
    "detail": "85 posts in 30 days from 11 of 12 vendors (failed: ESET: Feed returned no items)",
    "data": {
     "posts": [
+     {
+      "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
+      "source": "CrowdStrike",
+      "published": "2026-12-08T06:00:00.000Z",
+      "summary": "",
+      "names": []
+     },
+     {
+      "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
+      "source": "CrowdStrike",
+      "published": "2026-12-08T06:00:00.000Z",
+      "summary": "",
+      "names": []
+     },
      {
       "title": "Agentic AI framework drives web application attack",
       "url": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
@@ -4971,22 +5357,6 @@
       "names": []
      },
      {
-      "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
-      "source": "CrowdStrike",
-      "published": "2026-12-01T06:00:00.000Z",
-      "summary": "",
-      "names": []
-     },
-     {
-      "title": "How Session Token Theft Works and How CrowdStrike Stops It",
-      "url": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
-      "source": "CrowdStrike",
-      "published": "2026-12-01T06:00:00.000Z",
-      "summary": "",
-      "names": []
-     },
-     {
       "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
       "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
       "source": "Unit 42",
@@ -5130,16 +5500,6 @@
       ]
      },
      {
-      "title": "Java4Shell: JDK Vulnerability Exploiting a Flaw in High-Speed Base64 Processing Logic (CVE-2026-114938)",
-      "url": "https://asec.ahnlab.com/en/96686/",
-      "source": "AhnLab ASEC",
-      "published": "2026-11-19T15:00:00.000Z",
-      "summary": "Overview At approximately 6:00 a.M. On November 18, 2026 (Korea Standard Time), CVE-2026-114938, a vulnerability in Java’s standard Base64 decoder, was disclosed. Calif, the security research firm that discovered and disclosed the vulnerabi",
-      "names": [
-       "Java4Shell"
-      ]
-     },
-     {
       "title": "It hasn’t even been that long since PHP2Shell was disclosed—and now another PHP vulnerability?",
       "url": "https://asec.ahnlab.com/en/96690/",
       "source": "AhnLab ASEC",
@@ -5164,6 +5524,16 @@
       "published": "2026-11-19T15:00:00.000Z",
       "summary": "Overview Recently, the AhnLab SEcurity intelligence Center (ASEC) identified an attempt to bypass domestic security solutions using BYOVD (Bring Your Own Vulnerable Driver) in malware that disguises itself as legitimate AI tools. The malwar",
       "names": []
+     },
+     {
+      "title": "Java4Shell: JDK Vulnerability Exploiting a Flaw in High-Speed Base64 Processing Logic (CVE-2026-114938)",
+      "url": "https://asec.ahnlab.com/en/96686/",
+      "source": "AhnLab ASEC",
+      "published": "2026-11-19T15:00:00.000Z",
+      "summary": "Overview At approximately 6:00 a.M. On November 18, 2026 (Korea Standard Time), CVE-2026-114938, a vulnerability in Java’s standard Base64 decoder, was disclosed. Calif, the security research firm that discovered and disclosed the vulnerabi",
+      "names": [
+       "Java4Shell"
+      ]
      },
      {
       "title": "30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable",
@@ -5332,6 +5702,14 @@
       "names": []
      },
      {
+      "title": "October 2026 Threat Trend Report on Ransomware",
+      "url": "https://asec.ahnlab.com/en/96734/",
+      "source": "AhnLab ASEC",
+      "published": "2026-11-12T15:00:00.000Z",
+      "summary": "Purpose and Scope This report summarizes the quantity of new ransomware samples collected, the number of affected systems, and statistics on targeted businesses during the month of October 2026, as well as major Korean & Global ransomware i",
+      "names": []
+     },
+     {
       "title": "October 2026 Dark Web Breach Incident Trend Report",
       "url": "https://asec.ahnlab.com/en/96574/",
       "source": "AhnLab ASEC",
@@ -5353,14 +5731,6 @@
       "source": "AhnLab ASEC",
       "published": "2026-11-12T15:00:00.000Z",
       "summary": "Note The October 2026 Dark Web Threat Actor Trend Report focuses on hacktivists, deep web and dark web activities, and publicly reported cyberattack incidents. It was noted that the factual accuracy of some of the content is difficult to ve",
-      "names": []
-     },
-     {
-      "title": "October 2026 Threat Trend Report on Ransomware",
-      "url": "https://asec.ahnlab.com/en/96734/",
-      "source": "AhnLab ASEC",
-      "published": "2026-11-12T15:00:00.000Z",
-      "summary": "Purpose and Scope This report summarizes the quantity of new ransomware samples collected, the number of affected systems, and statistics on targeted businesses during the month of October 2026, as well as major Korean & Global ransomware i",
       "names": []
      },
      {
@@ -5562,8 +5932,8 @@
    "label": "Detection alerts and vendor coverage (worked out from the sources above)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-08T17:25:26.043Z",
-   "lastOkAt": "2026-12-08T17:25:26.043Z",
+   "checkedAt": "2026-12-08T18:26:12.774Z",
+   "lastOkAt": "2026-12-08T18:26:12.774Z",
    "page": "https://www.microsoft.com/en-us/wdsi/threats/threat-search",
    "lastModified": "",
    "detail": "19 detection alerts · 25 threats: 6 Yes, 19 Unclear, 0 lookup failed, 0 queued · 23 KEV CVEs in 14 days · 230 changelog versions indexed (30 days)",
@@ -5583,7 +5953,7 @@
        "source": "The Hacker News",
        "published": "2026-12-03T17:24:41.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.583.0",
@@ -5599,7 +5969,7 @@
        "source": "The Hacker News",
        "published": "2026-12-01T09:37:01.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.576.0",
@@ -5615,7 +5985,7 @@
        "source": "The Hacker News",
        "published": "2026-12-01T09:37:01.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.574.0",
@@ -5631,7 +6001,7 @@
        "source": "The Hacker News",
        "published": "2026-12-02T06:22:12.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.566.0",
@@ -5647,7 +6017,7 @@
        "source": "eSentire",
        "published": "2026-11-24T15:48:39.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.566.0",
@@ -5663,7 +6033,7 @@
        "source": "Bitdefender",
        "published": "2026-11-20T16:49:31.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.565.0",
@@ -5679,7 +6049,7 @@
        "source": "Bitdefender",
        "published": "2026-11-20T16:49:31.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.555.0",
@@ -5695,7 +6065,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.555.0",
@@ -5711,7 +6081,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.555.0",
@@ -5727,7 +6097,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.553.0",
@@ -5743,7 +6113,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.553.0",
@@ -5759,7 +6129,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.553.0",
@@ -5775,7 +6145,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.503.0",
@@ -5791,7 +6161,7 @@
        "source": "The Hacker News",
        "published": "2026-11-26T15:13:41.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.500.0",
@@ -5807,7 +6177,7 @@
        "source": "The Hacker News",
        "published": "2026-11-27T11:49:34.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.500.0",
@@ -5823,7 +6193,7 @@
        "source": "The Hacker News",
        "published": "2026-11-27T11:49:34.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.497.0",
@@ -5839,7 +6209,7 @@
        "source": "BleepingComputer",
        "published": "2026-11-26T15:23:28.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.485.0",
@@ -5855,7 +6225,7 @@
        "source": "The Hacker News",
        "published": "2026-11-24T16:54:07.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "version": "1.463.485.0",
@@ -5871,7 +6241,7 @@
        "source": "BleepingComputer",
        "published": "2026-11-26T15:23:28.000Z"
       },
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      }
     ],
     "coverage": [
@@ -5902,7 +6272,7 @@
        "Backdoor:PowerShell/VinciRAT!MSR"
       ],
       "basis": "In Defender's detection changelog: Backdoor:PowerShell/VinciRAT!AMTB in security intelligence 1.463.566.0 and 3 more in the last 30 days.",
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "threat": "ShinyHunters",
@@ -5955,7 +6325,7 @@
        "Trojan:Win32/ClickFix.JH8"
       ],
       "basis": "In Defender's detection changelog: Trojan:Win32/ClickFix.PP!MTB in security intelligence 1.463.660.0 and 27 more in the last 30 days.",
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "threat": "Warden",
@@ -5969,7 +6339,7 @@
        "Trojan:Win32/WARDENStealer!atmn"
       ],
       "basis": "In Defender's detection changelog: Trojan:Win32/WARDENStealer!atmn in security intelligence 1.463.553.0.",
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "threat": "ROMULUS",
@@ -6001,7 +6371,7 @@
        "Trojan:Win32/ClickFix.JH8"
       ],
       "basis": "In Defender's detection changelog: Trojan:Win32/ClickFix.PP!MTB in security intelligence 1.463.660.0 and 27 more in the last 30 days.",
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "threat": "LegionLoader",
@@ -6018,11 +6388,11 @@
       "checkedAt": "2026-12-08T03:20:26.036Z"
      },
      {
-      "threat": "Java4Shell",
+      "threat": "PHP2Shell",
       "vendor": "AhnLab ASEC",
       "kind": "vendor",
-      "title": "Java4Shell: JDK Vulnerability Exploiting a Flaw in High-Speed Base64 Processing Logic (CVE-2026-114938)",
-      "url": "https://asec.ahnlab.com/en/96686/",
+      "title": "It hasn’t even been that long since PHP2Shell was disclosed—and now another PHP vulnerability?",
+      "url": "https://asec.ahnlab.com/en/96690/",
       "published": "2026-11-19T15:00:00.000Z",
       "coverage": "Unclear",
       "detections": [],
@@ -6030,11 +6400,11 @@
       "checkedAt": "2026-12-08T03:20:26.036Z"
      },
      {
-      "threat": "PHP2Shell",
+      "threat": "Java4Shell",
       "vendor": "AhnLab ASEC",
       "kind": "vendor",
-      "title": "It hasn’t even been that long since PHP2Shell was disclosed—and now another PHP vulnerability?",
-      "url": "https://asec.ahnlab.com/en/96690/",
+      "title": "Java4Shell: JDK Vulnerability Exploiting a Flaw in High-Speed Base64 Processing Logic (CVE-2026-114938)",
+      "url": "https://asec.ahnlab.com/en/96686/",
       "published": "2026-11-19T15:00:00.000Z",
       "coverage": "Unclear",
       "detections": [],
@@ -6290,7 +6660,7 @@
        "Exploit:Python/CVE-2026-61500.KO!MTB"
       ],
       "coverage": "Detection found",
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "cve": "CVE-2026-120705",
@@ -6474,7 +6844,7 @@
        "Exploit:MSIL/CVE-2026-131914.G!MTB"
       ],
       "coverage": "Detection found",
-      "checkedAt": "2026-12-08T17:25:26.043Z"
+      "checkedAt": "2026-12-08T18:26:12.774Z"
      },
      {
       "cve": "CVE-2026-132165",
