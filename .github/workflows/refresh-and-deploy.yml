@@ -23,6 +23,7 @@ jobs:
     timeout-minutes: 15
     outputs:
       changed: ${{ steps.collect.outputs.changed }}
+      deploy: ${{ steps.gate.outputs.deploy }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,6 +37,7 @@ jobs:
         id: gate
         run: |
           collect=true
+          echo "deploy=false" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event_name }}" = "push" ]; then collect=false; fi
           # The extra 15-minute schedule only matters on Patch Tuesday and the day after (UTC).
           if [ "${{ github.event.schedule }}" = "2,32,47 * 8-15 * *" ]; then
@@ -48,6 +50,7 @@ jobs:
             fi
           fi
           echo "collect=$collect" >> "$GITHUB_OUTPUT"
+          echo "deploy=true" >> "$GITHUB_OUTPUT"
 
       - name: Unit tests
         if: steps.gate.outputs.skip != 'true'
@@ -109,7 +112,7 @@ jobs:
 
   deploy:
     needs: build
-    if: needs.build.result == 'success'
+    if: needs.build.result == 'success' && needs.build.outputs.deploy == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
