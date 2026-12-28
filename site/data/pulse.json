@@ -1,19 +1,19 @@
 {
  "schema": 4,
- "checkedAt": "2026-12-27T22:56:10.914Z",
- "contentChangedAt": "2026-12-27T22:56:10.914Z",
+ "checkedAt": "2026-12-28T02:54:14.471Z",
+ "contentChangedAt": "2026-12-28T02:54:14.471Z",
  "changes": [
   {
    "field": "Security intelligence",
    "kind": "changed",
-   "from": "1.467.203.0",
-   "to": "1.467.204.0"
+   "from": "1.467.204.0",
+   "to": "1.467.208.0"
   },
   {
    "field": "mpam-fe.exe",
    "kind": "changed",
-   "from": "1.467.203.0",
-   "to": "1.467.204.0"
+   "from": "1.467.204.0",
+   "to": "1.467.208.0"
   }
  ],
  "patch": {
@@ -26,8 +26,8 @@
    "label": "Download packages (go.microsoft.com)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-updates",
    "lastModified": "",
    "detail": "3 of 3 packages resolved · file lists for 1 · offline kit platform 4.18.26100.4",
@@ -39,12 +39,12 @@
      "kb": "KB2267602",
      "latestUrl": "https://go.microsoft.com/fwlink/?LinkID=121721&arch=x64",
      "page": "https://www.microsoft.com/en-us/wdsi/definitions",
-     "version": "1.467.204.0",
+     "version": "1.467.208.0",
      "engine": "1.1.26110.10",
      "platform": "",
-     "lastModified": "2026-12-27T18:13:44.000Z",
-     "bytes": 231033288,
-     "downloadUrl": "https://definitionupdates.microsoft.com/packages/content/mpam-fe.exe?packageType=Signatures&packageVersion=1.467.204.0&arch=amd64&engineVersion=1.1.26110.10",
+     "lastModified": "2026-12-27T23:49:43.000Z",
+     "bytes": 231090632,
+     "downloadUrl": "https://definitionupdates.microsoft.com/packages/content/mpam-fe.exe?packageType=Signatures&packageVersion=1.467.208.0&arch=amd64&engineVersion=1.1.26110.10",
      "contents": [
       "mpengine.dll",
       "mpasbase.vdm",
@@ -97,17 +97,17 @@
    "label": "Security intelligence page",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://www.microsoft.com/en-us/wdsi/definitions",
    "lastModified": "",
-   "detail": "1.467.204.0 · engine 1.1.26110.10 · platform 4.18.26110.10",
+   "detail": "1.467.208.0 · engine 1.1.26110.10 · platform 4.18.26110.10",
    "data": {
-    "securityIntelligence": "1.467.204.0",
+    "securityIntelligence": "1.467.208.0",
     "engine": "1.1.26110.10",
     "platform": "4.18.26110.10",
-    "releasedAt": "2026-12-27T21:01:51.000Z",
-    "releasedRaw": "12/27/2026 9:01:51 PM",
+    "releasedAt": "2026-12-28T02:25:15.000Z",
+    "releasedRaw": "12/28/2026 2:25:15 AM",
     "clockZone": "UTC",
     "clockBasis": "Verified this run: read as Pacific time the release would be in the future, so the page clock is UTC.",
     "url": "https://www.microsoft.com/en-us/wdsi/definitions"
@@ -117,8 +117,8 @@
    "label": "Platform and engine release list (Learn)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://learn.microsoft.com/en-us/defender-endpoint/msda-updates-previous-versions-technical-upgrade-support",
    "lastModified": "2026-12-03T06:59:32.000Z",
    "detail": "8 monthly releases listed, latest February 2026",
@@ -196,80 +196,116 @@
    "label": "Detection changelog",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://www.microsoft.com/en-us/wdsi/definitions/antimalware-definition-release-notes",
    "lastModified": "",
-   "detail": "1.467.204.0 · 56 Windows detections · 10 versions kept",
+   "detail": "1.467.208.0 · 75 Windows detections · 10 versions kept",
    "data": {
-    "version": "1.467.204.0",
-    "releasedRaw": "12/27/2026 8:55:53 PM",
+    "version": "1.467.208.0",
+    "releasedRaw": "12/28/2026 2:20:31 AM",
     "rows": [
      {
-      "name": "HackTool:PowerShell/EmpireAgent!AMTB",
-      "severity": "high",
-      "change": "added",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:PowerShell/EmpireAgent!AMTB&ThreatID=2147985427"
-     },
-     {
-      "name": "HackTool:PowerShell/MonitoringTool!AMTB",
-      "severity": "high",
-      "change": "added",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:PowerShell/MonitoringTool!AMTB&ThreatID=2147985428"
-     },
-     {
-      "name": "HackTool:PowerShell/ReverseShell!AMTB",
-      "severity": "high",
-      "change": "added",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:PowerShell/ReverseShell!AMTB&ThreatID=2147985426"
-     },
-     {
-      "name": "Backdoor:MSIL/XWormRAT!rfn",
+      "name": "Backdoor:MSIL/AsyncRAT!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Backdoor:MSIL/XWormRAT!rfn&ThreatID=2147921919"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Backdoor:MSIL/AsyncRAT!rfn&ThreatID=2147821631"
      },
      {
-      "name": "Backdoor:PowerShell/Agent!AMTB",
+      "name": "Backdoor:MSIL/Bladabindi!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Backdoor:PowerShell/Agent!AMTB&ThreatID=2147984010"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Backdoor:MSIL/Bladabindi!rfn&ThreatID=2147692010"
      },
      {
-      "name": "Backdoor:Win32/Hupigon!rfn",
+      "name": "Backdoor:MSIL/Quasar!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Backdoor:Win32/Hupigon!rfn&ThreatID=2147692153"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Backdoor:MSIL/Quasar!rfn&ThreatID=2147782336"
      },
      {
-      "name": "Backdoor:Win64/PortStarter!rfn",
+      "name": "Backdoor:MSIL/XWorm!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Backdoor:Win64/PortStarter!rfn&ThreatID=2147938828"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Backdoor:MSIL/XWorm!rfn&ThreatID=2147930250"
      },
      {
-      "name": "BrowserModifier:Win32/MediaArena",
-      "severity": "high",
+      "name": "Backdoor:Win64/Vankul!rfn",
+      "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=BrowserModifier:Win32/MediaArena&ThreatID=362962"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Backdoor:Win64/Vankul!rfn&ThreatID=2147932604"
      },
      {
-      "name": "HackTool:PowerShell/InvokeObfuscation!AMTB",
-      "severity": "high",
+      "name": "Behavior:Win32/QuartzMoor!apsi",
+      "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:PowerShell/InvokeObfuscation!AMTB&ThreatID=2147985292"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Behavior:Win32/QuartzMoor!apsi&ThreatID=2147970393"
      },
      {
-      "name": "HackTool:PowerShell/UACBypass!AMTB",
+      "name": "HackTool:BAT/AutoKMS!AMTB",
       "severity": "high",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:PowerShell/UACBypass!AMTB&ThreatID=2147972515"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:BAT/AutoKMS!AMTB&ThreatID=2147934722"
      },
      {
-      "name": "HackTool:Win32/Crack!MTB",
+      "name": "HackTool:NPM/Multiverze!rfn",
       "severity": "high",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:Win32/Crack!MTB&ThreatID=2147745913"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:NPM/Multiverze!rfn&ThreatID=2147980125"
+     },
+     {
+      "name": "HackTool:Python/Impacket!MSR",
+      "severity": "high",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:Python/Impacket!MSR&ThreatID=2147842772"
+     },
+     {
+      "name": "HackTool:Python/Impacket.AAM",
+      "severity": "high",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:Python/Impacket.AAM&ThreatID=2147918367"
+     },
+     {
+      "name": "HackTool:Script/AutoKMS!AMTB",
+      "severity": "high",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:Script/AutoKMS!AMTB&ThreatID=2147932867"
+     },
+     {
+      "name": "HackTool:Script/Multiverze!rfn",
+      "severity": "high",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:Script/Multiverze!rfn&ThreatID=2147941028"
+     },
+     {
+      "name": "HackTool:VBS/WMIExec!MTB",
+      "severity": "high",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:VBS/WMIExec!MTB&ThreatID=2147984221"
+     },
+     {
+      "name": "HackTool:Win32/crack",
+      "severity": "high",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:Win32/crack&ThreatID=2147734096"
+     },
+     {
+      "name": "HackTool:Win32/Keygen",
+      "severity": "high",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=HackTool:Win32/Keygen&ThreatID=2147593794"
+     },
+     {
+      "name": "PWS:MSIL/Polazert!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=PWS:MSIL/Polazert!rfn&ThreatID=2147930328"
+     },
+     {
+      "name": "PWS:Python/Multiverze!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=PWS:Python/Multiverze!rfn&ThreatID=2147948100"
      },
      {
       "name": "Ransom:MSIL/DeadLock!rfn",
@@ -278,28 +314,76 @@
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Ransom:MSIL/DeadLock!rfn&ThreatID=2147983217"
      },
      {
+      "name": "Ransom:Win32/ContiCrypt!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Ransom:Win32/ContiCrypt!rfn&ThreatID=2147930371"
+     },
+     {
       "name": "Ransom:Win32/Filecoder!rfn",
       "severity": "severe",
       "change": "updated",
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Ransom:Win32/Filecoder!rfn&ThreatID=2147739837"
      },
      {
-      "name": "Ransom:Win32/Trigona!MTB",
+      "name": "Ransom:Win32/Trigona!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Ransom:Win32/Trigona!MTB&ThreatID=2147847526"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Ransom:Win32/Trigona!rfn&ThreatID=2147934355"
      },
      {
-      "name": "Trojan:JS/Stealer!AMTB",
+      "name": "Ransom:Win64/Magniber!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:JS/Stealer!AMTB&ThreatID=2147958513"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Ransom:Win64/Magniber!rfn&ThreatID=2147819685"
      },
      {
-      "name": "Trojan:MSIL/AsyncRAT!rfn",
+      "name": "Spyware:Python/Multiverze!rfn",
+      "severity": "high",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Spyware:Python/Multiverze!rfn&ThreatID=460633"
+     },
+     {
+      "name": "Trojan:HTML/Phish!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:MSIL/AsyncRAT!rfn&ThreatID=2147921955"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:HTML/Phish!rfn&ThreatID=2147726754"
+     },
+     {
+      "name": "Trojan:INF/Cmstpass!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:INF/Cmstpass!rfn&ThreatID=2147953727"
+     },
+     {
+      "name": "Trojan:MSIL/AgentTesla!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:MSIL/AgentTesla!rfn&ThreatID=2147734417"
+     },
+     {
+      "name": "Trojan:MSIL/CoinMiner!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:MSIL/CoinMiner!rfn&ThreatID=2147708108"
+     },
+     {
+      "name": "Trojan:MSIL/Jalapeno!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:MSIL/Jalapeno!rfn&ThreatID=2147930258"
+     },
+     {
+      "name": "Trojan:MSIL/Lazy!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:MSIL/Lazy!rfn&ThreatID=2147921981"
+     },
+     {
+      "name": "Trojan:NPM/Multiverze!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:NPM/Multiverze!rfn&ThreatID=2147980043"
      },
      {
       "name": "Trojan:O97M/DDownloader!rfn",
@@ -314,46 +398,28 @@
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:PDF/Phish!rfn&ThreatID=2147722521"
      },
      {
-      "name": "Trojan:PowerShell/Agent!AMTB",
+      "name": "Trojan:PowerShell/DCRat!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:PowerShell/Agent!AMTB&ThreatID=2147935489"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:PowerShell/DCRat!rfn&ThreatID=2147951117"
      },
      {
-      "name": "Trojan:PowerShell/Boxter!AMTB",
+      "name": "Trojan:PowerShell/Pklotide.A",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:PowerShell/Boxter!AMTB&ThreatID=2147957703"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:PowerShell/Pklotide.A&ThreatID=2147726636"
      },
      {
-      "name": "Trojan:PowerShell/KDotGrabber!rfn",
+      "name": "Trojan:Python/Multiverze!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:PowerShell/KDotGrabber!rfn&ThreatID=2147932851"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Python/Multiverze!rfn&ThreatID=2147933408"
      },
      {
-      "name": "Trojan:PowerShell/Loader!AMTB",
+      "name": "Trojan:Script/Multiverze!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:PowerShell/Loader!AMTB&ThreatID=2147956580"
-     },
-     {
-      "name": "Trojan:PowerShell/Pterodo!rfn",
-      "severity": "severe",
-      "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:PowerShell/Pterodo!rfn&ThreatID=2147949592"
-     },
-     {
-      "name": "Trojan:PowerShell/RevShell!AMTB",
-      "severity": "severe",
-      "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:PowerShell/RevShell!AMTB&ThreatID=2147985097"
-     },
-     {
-      "name": "Trojan:Python/Stealer!AMTB",
-      "severity": "severe",
-      "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Python/Stealer!AMTB&ThreatID=2147957152"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Script/Multiverze!rfn&ThreatID=2147933035"
      },
      {
       "name": "Trojan:VBS/Emotet!rfn",
@@ -362,34 +428,34 @@
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:VBS/Emotet!rfn&ThreatID=2147930488"
      },
      {
-      "name": "Trojan:VBS/Obfuse!rfn",
+      "name": "Trojan:Win32/Alevaul!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:VBS/Obfuse!rfn&ThreatID=2147761141"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Alevaul!rfn&ThreatID=2147927553"
      },
      {
-      "name": "Trojan:VBS/Qakbot!rfn",
+      "name": "Trojan:Win32/Azorult!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:VBS/Qakbot!rfn&ThreatID=2147840508"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Azorult!rfn&ThreatID=2147742735"
      },
      {
-      "name": "Trojan:Win32/Casdet!rfn",
+      "name": "Trojan:Win32/ClickFix.DAD!MTB",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Casdet!rfn&ThreatID=2147727512"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/ClickFix.DAD!MTB&ThreatID=2147943081"
      },
      {
-      "name": "Trojan:Win32/Convagent!rfn",
+      "name": "Trojan:Win32/Coroxy!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Convagent!rfn&ThreatID=2147786522"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Coroxy!rfn&ThreatID=2147774048"
      },
      {
-      "name": "Trojan:Win32/DllInject!rfn",
+      "name": "Trojan:Win32/Delf!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/DllInject!rfn&ThreatID=2147819010"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Delf!rfn&ThreatID=2147693806"
      },
      {
       "name": "Trojan:Win32/Egairtigado!rfn",
@@ -404,10 +470,10 @@
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Kepavll!rfn&ThreatID=2147939874"
      },
      {
-      "name": "Trojan:Win32/Leonem!rfn",
+      "name": "Trojan:Win32/Lazy!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Leonem!rfn&ThreatID=2147827561"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Lazy!rfn&ThreatID=2147930602"
      },
      {
       "name": "Trojan:Win32/Malgent",
@@ -416,16 +482,22 @@
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Malgent&ThreatID=2147794830"
      },
      {
+      "name": "Trojan:Win32/Malgent!MSR",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Malgent!MSR&ThreatID=2147742994"
+     },
+     {
+      "name": "Trojan:Win32/Malgent!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Malgent!rfn&ThreatID=2147744130"
+     },
+     {
       "name": "Trojan:Win32/Pomal!rfn",
       "severity": "severe",
       "change": "updated",
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Pomal!rfn&ThreatID=2147925201"
-     },
-     {
-      "name": "Trojan:Win32/Qakbot!rfn",
-      "severity": "severe",
-      "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Qakbot!rfn&ThreatID=2147741188"
      },
      {
       "name": "Trojan:Win32/Qwexlafiba!rfn",
@@ -440,28 +512,16 @@
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Ravartar!rfn&ThreatID=2147965211"
      },
      {
-      "name": "Trojan:Win32/Rozena!rfn",
-      "severity": "severe",
-      "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Rozena!rfn&ThreatID=2147719897"
-     },
-     {
-      "name": "Trojan:Win32/Salgorea!rfn",
-      "severity": "severe",
-      "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Salgorea!rfn&ThreatID=2147695020"
-     },
-     {
       "name": "Trojan:Win32/Seheq!rfn",
       "severity": "severe",
       "change": "updated",
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Seheq!rfn&ThreatID=2147754938"
      },
      {
-      "name": "Trojan:Win32/Solarmarker!rfn",
+      "name": "Trojan:Win32/Sehyioa.A!cl",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Solarmarker!rfn&ThreatID=2147936145"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Sehyioa.A!cl&ThreatID=2147726426"
      },
      {
       "name": "Trojan:Win32/Suschil!rfn",
@@ -470,34 +530,100 @@
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Suschil!rfn&ThreatID=2147927547"
      },
      {
+      "name": "Trojan:Win32/TelemonRAT!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/TelemonRAT!rfn&ThreatID=2147982076"
+     },
+     {
+      "name": "Trojan:Win32/WinLNK!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/WinLNK!rfn&ThreatID=2147728186"
+     },
+     {
+      "name": "Trojan:Win32/WinLNKRun!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/WinLNKRun!rfn&ThreatID=2147938833"
+     },
+     {
+      "name": "Trojan:Win32/XenoRat!MSR",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/XenoRat!MSR&ThreatID=2147926587"
+     },
+     {
       "name": "Trojan:Win32/Yomal!rfn",
       "severity": "severe",
       "change": "updated",
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win32/Yomal!rfn&ThreatID=2147927549"
      },
      {
-      "name": "Trojan:Win64/OysterLoader!rfn",
+      "name": "Trojan:Win64/AsyncRat!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/OysterLoader!rfn&ThreatID=2147943429"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/AsyncRat!rfn&ThreatID=2147922017"
      },
      {
-      "name": "Trojan:Win64/ZincCask!rfn",
+      "name": "Trojan:Win64/BazaarLoader!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/ZincCask!rfn&ThreatID=2147983844"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/BazaarLoader!rfn&ThreatID=2147934207"
      },
      {
-      "name": "Trojan:Win64/ZStealer.AZ!MTB",
+      "name": "Trojan:Win64/CoinMiner!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/ZStealer.AZ!MTB&ThreatID=2147982919"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/CoinMiner!rfn&ThreatID=2147728922"
      },
      {
-      "name": "TrojanDownloader:BAT/QakBotLoader!rfn",
+      "name": "Trojan:Win64/Emotet!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=TrojanDownloader:BAT/QakBotLoader!rfn&ThreatID=2147930410"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/Emotet!rfn&ThreatID=2147728455"
+     },
+     {
+      "name": "Trojan:Win64/Emotetcrypt!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/Emotetcrypt!rfn&ThreatID=2147818298"
+     },
+     {
+      "name": "Trojan:Win64/EmotetPacker!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/EmotetPacker!rfn&ThreatID=2147930419"
+     },
+     {
+      "name": "Trojan:Win64/IcedID!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/IcedID!rfn&ThreatID=2147779528"
+     },
+     {
+      "name": "Trojan:Win64/KillAv!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/KillAv!rfn&ThreatID=2147933320"
+     },
+     {
+      "name": "Trojan:Win64/Mikey!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/Mikey!rfn&ThreatID=2147930308"
+     },
+     {
+      "name": "Trojan:Win64/RedLineStealer!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/RedLineStealer!rfn&ThreatID=2147930670"
+     },
+     {
+      "name": "Trojan:Win64/Vidar!rfn",
+      "severity": "severe",
+      "change": "updated",
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:Win64/Vidar!rfn&ThreatID=2147931887"
      },
      {
       "name": "TrojanDownloader:JS/Qakbot!rfn",
@@ -512,16 +638,10 @@
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=TrojanDownloader:O97M/Emotet!rfn&ThreatID=2147743970"
      },
      {
-      "name": "TrojanDownloader:O97M/MuddyWater!MTB",
+      "name": "TrojanDropper:PowerShell/Doprimm!rfn",
       "severity": "severe",
       "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=TrojanDownloader:O97M/MuddyWater!MTB&ThreatID=2147965313"
-     },
-     {
-      "name": "TrojanDownloader:PowerShell/Boxter!AMTB",
-      "severity": "severe",
-      "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=TrojanDownloader:PowerShell/Boxter!AMTB&ThreatID=2147958862"
+      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=TrojanDropper:PowerShell/Doprimm!rfn&ThreatID=2147933823"
      },
      {
       "name": "VirTool:INF/Autorun!rfn",
@@ -534,15 +654,11 @@
       "severity": "severe",
       "change": "updated",
       "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=VirTool:Win32/Autorun!rfn&ThreatID=2147727087"
-     },
-     {
-      "name": "VirTool:Win32/DelfInject!rfn",
-      "severity": "severe",
-      "change": "updated",
-      "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=VirTool:Win32/DelfInject!rfn&ThreatID=2147921973"
      }
     ],
     "versions": [
+     "1.467.208.0",
+     "1.467.206.0",
      "1.467.204.0",
      "1.467.203.0",
      "1.467.201.0",
@@ -740,11 +856,27 @@
      "1.463.544.0",
      "1.463.542.0",
      "1.463.539.0",
-     "1.463.538.0",
-     "1.463.537.0",
-     "1.463.531.0"
+     "1.463.538.0"
     ],
     "history": [
+     {
+      "version": "1.467.208.0",
+      "releasedRaw": "12/28/2026 2:20:31 AM",
+      "releasedAt": "2026-12-28T02:20:31.000Z",
+      "added": 0,
+      "updated": 75,
+      "file": "data/changelog/1.467.208.0.json",
+      "newFamilies": []
+     },
+     {
+      "version": "1.467.206.0",
+      "releasedRaw": "12/27/2026 11:25:25 PM",
+      "releasedAt": "2026-12-27T23:25:25.000Z",
+      "added": 0,
+      "updated": 44,
+      "file": "data/changelog/1.467.206.0.json",
+      "newFamilies": []
+     },
      {
       "version": "1.467.204.0",
       "releasedRaw": "12/27/2026 8:55:53 PM",
@@ -828,36 +960,18 @@
        "HackTool:PowerShell/DarkHydrus!AMTB",
        "Trojan:PowerShell/Memesware!AMTB"
       ]
-     },
-     {
-      "version": "1.467.189.0",
-      "releasedRaw": "12/26/2026 10:12:50 PM",
-      "releasedAt": "2026-12-26T22:12:50.000Z",
-      "added": 0,
-      "updated": 9,
-      "file": "data/changelog/1.467.189.0.json",
-      "newFamilies": []
-     },
-     {
-      "version": "1.467.188.0",
-      "releasedRaw": "12/26/2026 7:32:39 PM",
-      "releasedAt": "2026-12-26T19:32:39.000Z",
-      "added": 3,
-      "updated": 103,
-      "file": "data/changelog/1.467.188.0.json",
-      "newFamilies": []
      }
     ],
     "url": "https://www.microsoft.com/en-us/wdsi/definitions/antimalware-definition-release-notes",
-    "releasedAt": "2026-12-27T20:55:53.000Z"
+    "releasedAt": "2026-12-28T02:20:31.000Z"
    }
   },
   "sense": {
    "label": "Sense (EDR sensor) build, Update Catalog",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5005292",
    "lastModified": "",
    "detail": "Latest 10.8845.26090.1016 · Current Channel (Broad) · 1 version in the catalog · KB5005292 page names 10.8838 or later",
@@ -1060,8 +1174,8 @@
    "label": "Security Update Guide (MSRC API)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://msrc.microsoft.com/update-guide",
    "lastModified": "",
    "detail": "2026-Dec: 802 Windows CVEs, 66 Critical, 5 Defender or Intune · 3 months kept",
@@ -1070,13 +1184,13 @@
     "windowsTotal": 802,
     "critical": 66,
     "perOs": {
-     "srv2022": {
-      "total": 716,
-      "critical": 61
-     },
      "srv2019": {
       "total": 678,
       "critical": 57
+     },
+     "srv2022": {
+      "total": 716,
+      "critical": 61
      },
      "srv2025": {
       "total": 775,
@@ -1135,13 +1249,13 @@
       "windowsTotal": 802,
       "critical": 66,
       "perOs": {
-       "srv2022": {
-        "total": 716,
-        "critical": 61
-       },
        "srv2019": {
         "total": 678,
         "critical": 57
+       },
+       "srv2022": {
+        "total": 716,
+        "critical": 61
        },
        "srv2025": {
         "total": 775,
@@ -1293,8 +1407,8 @@
    "label": "CISA Known Exploited Vulnerabilities",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "lastModified": "2026-12-23T17:48:04.000Z",
    "detail": "20 Microsoft Windows or endpoint entries in 12 months · 43 CVEs of any vendor added in 14 days",
@@ -2434,8 +2548,8 @@
    "label": "Windows release health",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://learn.microsoft.com/en-us/windows/release-health/",
    "lastModified": "2026-12-18T23:40:04.000Z",
    "detail": "2 open across 5 pages",
@@ -2571,8 +2685,8 @@
    "label": "Intune what's new",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://learn.microsoft.com/en-us/intune/whats-new/",
    "lastModified": "2026-12-21T23:37:15.000Z",
    "detail": "6 weeks with 19 Windows or security items · 11 in-development items",
@@ -2808,8 +2922,8 @@
    "label": "Defender for Endpoint what's new",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
    "lastModified": "2026-12-21T13:37:47.000Z",
    "detail": "9 Windows items",
@@ -2918,8 +3032,8 @@
    "label": "News feeds",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://www.microsoft.com/en-us/security/blog/",
    "lastModified": "",
    "detail": "3 relevant headlines from 5 feeds",
@@ -3040,7 +3154,7 @@
    "label": "Reddit (via Arctic Shift)",
    "ok": false,
    "stale": true,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
    "lastOkAt": "2026-12-24T23:33:23.576Z",
    "page": "https://www.reddit.com/r/DefenderATP/",
    "lastModified": "",
@@ -3308,8 +3422,8 @@
    "label": "Qualys Patch Tuesday QIDs",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://threatprotect.qualys.com/",
    "lastModified": "",
    "detail": "17 QIDs for 2026-Dec, 19 QIDs for 2026-Nov, 28 QIDs for 2026-Oct",
@@ -3426,11 +3540,11 @@
    "label": "Public hashes (TweetFeed + AlienVault OTX)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://tweetfeed.live/",
    "lastModified": "",
-   "detail": "20 Windows hashes kept, 0 with an OTX analysis · VirusTotal: 20 of 20 analysed, 5 Microsoft misses (other engines detect, Microsoft does not; Kaspersky not counted)",
+   "detail": "20 Windows hashes kept, 0 with an OTX analysis · 2 non-Windows files left out · VirusTotal: 18 of 18 analysed, 4 Microsoft misses (other engines detect, Microsoft does not; Kaspersky not counted)",
    "data": {
     "rows": [
      {
@@ -3443,7 +3557,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:12.986Z",
+      "checkedAt": "2026-12-28T02:54:16.450Z",
       "vt": "https://www.virustotal.com/gui/file/9bff9124848050190df5f800234ff8a5d5e24296e90f08c9d643265657876da4",
       "otx": "https://otx.alienvault.com/indicator/file/9bff9124848050190df5f800234ff8a5d5e24296e90f08c9d643265657876da4",
       "vtResult": {
@@ -3471,7 +3585,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:13.065Z",
+      "checkedAt": "2026-12-28T02:54:16.474Z",
       "vt": "https://www.virustotal.com/gui/file/cc95f500e42e0d859cfc45c08c95612867bf4e2cb079e894b3eb3a4aac4fbcaa",
       "otx": "https://otx.alienvault.com/indicator/file/cc95f500e42e0d859cfc45c08c95612867bf4e2cb079e894b3eb3a4aac4fbcaa",
       "vtResult": {
@@ -3489,7 +3603,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:13.125Z",
+      "checkedAt": "2026-12-28T02:54:16.495Z",
       "vt": "https://www.virustotal.com/gui/file/23180ae57408c4264606906ff1a4bf41c25fef31369daae62be24383f132d0e6",
       "otx": "https://otx.alienvault.com/indicator/file/23180ae57408c4264606906ff1a4bf41c25fef31369daae62be24383f132d0e6",
       "vtResult": {
@@ -3507,7 +3621,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:13.160Z",
+      "checkedAt": "2026-12-28T02:54:16.518Z",
       "vt": "https://www.virustotal.com/gui/file/986eecafa978036eb836f9e1845c1bde615cc9098c5518b55dc325f9c64e09c0",
       "otx": "https://otx.alienvault.com/indicator/file/986eecafa978036eb836f9e1845c1bde615cc9098c5518b55dc325f9c64e09c0",
       "vtResult": {
@@ -3525,7 +3639,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:13.191Z",
+      "checkedAt": "2026-12-28T02:54:16.542Z",
       "vt": "https://www.virustotal.com/gui/file/763ccad4af3fad579cbfe06e7d3bd2cf3fcaedca943d72f471f24cad3487e5b7",
       "otx": "https://otx.alienvault.com/indicator/file/763ccad4af3fad579cbfe06e7d3bd2cf3fcaedca943d72f471f24cad3487e5b7",
       "vtResult": {
@@ -3543,7 +3657,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:13.221Z",
+      "checkedAt": "2026-12-28T02:54:16.564Z",
       "vt": "https://www.virustotal.com/gui/file/a7fb1a9d45c880ccca20efe0b921a88070ac062a65dabb6601145c5505477e70",
       "otx": "https://otx.alienvault.com/indicator/file/a7fb1a9d45c880ccca20efe0b921a88070ac062a65dabb6601145c5505477e70",
       "vtResult": {
@@ -3561,7 +3675,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:13.251Z",
+      "checkedAt": "2026-12-28T02:54:16.587Z",
       "vt": "https://www.virustotal.com/gui/file/3bfcd323921e298ce7d05b771cdbf2b0bedf769f0e02e63ecf80138d53137bba",
       "otx": "https://otx.alienvault.com/indicator/file/3bfcd323921e298ce7d05b771cdbf2b0bedf769f0e02e63ecf80138d53137bba",
       "vtResult": {
@@ -3579,7 +3693,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:14.045Z",
+      "checkedAt": "2026-12-28T02:54:17.153Z",
       "vt": "https://www.virustotal.com/gui/file/2787e250b2effe9e936d3229cfbcc0ecfed160c74447abe7325c652c404f0fdf",
       "otx": "https://otx.alienvault.com/indicator/file/2787e250b2effe9e936d3229cfbcc0ecfed160c74447abe7325c652c404f0fdf",
       "vtResult": {
@@ -3607,7 +3721,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:14.075Z",
+      "checkedAt": "2026-12-28T02:54:17.175Z",
       "vt": "https://www.virustotal.com/gui/file/100db7ea9496ae780ce600ee878cc976e6cc952159ded44f1dd2133aad35fdf5",
       "otx": "https://otx.alienvault.com/indicator/file/100db7ea9496ae780ce600ee878cc976e6cc952159ded44f1dd2133aad35fdf5",
       "vtResult": {
@@ -3635,7 +3749,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:14.105Z",
+      "checkedAt": "2026-12-28T02:54:17.197Z",
       "vt": "https://www.virustotal.com/gui/file/138e0e1e0472e38fca793fb19d7086f765e0555c8f2d9aa154fa798d2563b0ae",
       "otx": "https://otx.alienvault.com/indicator/file/138e0e1e0472e38fca793fb19d7086f765e0555c8f2d9aa154fa798d2563b0ae",
       "vtResult": {
@@ -3663,7 +3777,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:14.135Z",
+      "checkedAt": "2026-12-28T02:54:17.218Z",
       "vt": "https://www.virustotal.com/gui/file/638e8936a8c7fab3fbb9b1a0d61a01a3da7d515831208e61ad6eb8ef2adc05ad",
       "otx": "https://otx.alienvault.com/indicator/file/638e8936a8c7fab3fbb9b1a0d61a01a3da7d515831208e61ad6eb8ef2adc05ad",
       "vtResult": {
@@ -3691,7 +3805,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:14.166Z",
+      "checkedAt": "2026-12-28T02:54:17.240Z",
       "vt": "https://www.virustotal.com/gui/file/54d767e329ebad041ba307c1c16c7a82852fd6ce62bef4fd44d15bbb828fe8f9",
       "otx": "https://otx.alienvault.com/indicator/file/54d767e329ebad041ba307c1c16c7a82852fd6ce62bef4fd44d15bbb828fe8f9",
       "vtResult": {
@@ -3719,7 +3833,7 @@
       "fileType": "",
       "defender": "",
       "other": "",
-      "checkedAt": "2026-12-27T22:56:14.197Z",
+      "checkedAt": "2026-12-28T02:54:17.260Z",
       "vt": "https://www.virustotal.com/gui/file/f82cb2be1231d59a8d149236a4f2796e1a194e801e787c453aca38c913f9b399",
       "otx": "https://otx.alienvault.com/indicator/file/f82cb2be1231d59a8d149236a4f2796e1a194e801e787c453aca38c913f9b399",
       "vtResult": {
@@ -3856,65 +3970,19 @@
        "excl": "kaspersky",
        "checkedAt": "2026-12-27T18:57:19.032Z"
       }
-     },
-     {
-      "hash": "f32ef63ec0811b31c8929d739d4ebce6138bc08ca204240c95553a8da8bd17db",
-      "reportedAt": "2026-12-27T10:55:54.000Z",
-      "reporter": "Malwarehunterr",
-      "tags": "#ClickFix #infostealer #malware",
-      "tweet": "https://x.com/Malwarehunterr/status/2134230151843971081",
-      "analysed": false,
-      "fileType": "",
-      "defender": "",
-      "other": "",
-      "checkedAt": "2026-12-27T18:55:20.884Z",
-      "vt": "https://www.virustotal.com/gui/file/f32ef63ec0811b31c8929d739d4ebce6138bc08ca204240c95553a8da8bd17db",
-      "otx": "https://otx.alienvault.com/indicator/file/f32ef63ec0811b31c8929d739d4ebce6138bc08ca204240c95553a8da8bd17db",
-      "vtResult": {
-       "found": true,
-       "malicious": 3,
-       "total": 73,
-       "others": 3,
-       "microsoft": "",
-       "microsoftState": "undetected",
-       "gap": true,
-       "analysedAt": "2026-12-21T20:53:06.000Z",
-       "fileType": "Win32 DLL",
-       "platform": "windows",
-       "excl": "kaspersky",
-       "checkedAt": "2026-12-27T18:57:34.452Z"
-      }
-     },
-     {
-      "hash": "703d10615279a8ce1d7a1f15fd00f871eaa95bc7c0bb05d3e945ddf48a01a58e",
-      "reportedAt": "2026-12-27T10:55:54.000Z",
-      "reporter": "Malwarehunterr",
-      "tags": "#ClickFix #infostealer #malware",
-      "tweet": "https://x.com/Malwarehunterr/status/2134230151843971081",
-      "analysed": false,
-      "fileType": "",
-      "defender": "",
-      "other": "",
-      "checkedAt": "2026-12-27T18:55:20.965Z",
-      "vt": "https://www.virustotal.com/gui/file/703d10615279a8ce1d7a1f15fd00f871eaa95bc7c0bb05d3e945ddf48a01a58e",
-      "otx": "https://otx.alienvault.com/indicator/file/703d10615279a8ce1d7a1f15fd00f871eaa95bc7c0bb05d3e945ddf48a01a58e",
-      "vtResult": {
-       "found": true,
-       "malicious": 24,
-       "total": 73,
-       "others": 23,
-       "microsoft": "Trojan:Win32/Qwexlafiba!rfn",
-       "microsoftState": "detected",
-       "gap": false,
-       "analysedAt": "2026-12-27T18:40:06.000Z",
-       "fileType": "Win32 DLL",
-       "platform": "windows",
-       "excl": "kaspersky",
-       "checkedAt": "2026-12-27T18:57:49.756Z"
-      }
      }
     ],
     "excluded": [
+     {
+      "hash": "0682bec9532ce39bde465e28ff3c9227a0d0f053dee17fffdf6786a2ca339588",
+      "fileType": "ZIP",
+      "at": "2026-12-28T02:54:14.471Z"
+     },
+     {
+      "hash": "59e0dddb8b417b7305874e282c22b202708e4367b33414e811bef209d2221f59",
+      "fileType": "ZIP",
+      "at": "2026-12-28T02:54:14.471Z"
+     },
      {
       "hash": "fc84628da7baa043dc41259cdf7afa31be533d16bbc849995a23a46362b816f2",
       "fileType": "Android",
@@ -4883,8 +4951,8 @@
     ],
     "vtStatus": "ok",
     "vtBudget": {
-     "day": "2026-12-27",
-     "used": 27
+     "day": "2026-12-28",
+     "used": 2
     },
     "vtNote": ""
    }
@@ -4893,8 +4961,8 @@
    "label": "Microsoft 365 roadmap",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://www.microsoft.com/microsoft-365/roadmap",
    "lastModified": "",
    "detail": "17 items stored, 15 for Defender for Endpoint or Intune",
@@ -5078,11 +5146,11 @@
    "label": "Vendor threat research feeds",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://unit42.paloaltonetworks.com/",
    "lastModified": "",
-   "detail": "89 posts in 30 days from 12 of 12 vendors",
+   "detail": "90 posts in 30 days from 12 of 12 vendors",
    "data": {
     "posts": [
      {
@@ -5221,6 +5289,14 @@
       "source": "CrowdStrike",
       "published": "2026-12-18T06:00:00.000Z",
       "summary": "",
+      "names": []
+     },
+     {
+      "title": "Beware of Phishing Emails Disguised as Requests for Shipping Cost Estimates",
+      "url": "https://asec.ahnlab.com/en/97358/",
+      "source": "AhnLab ASEC",
+      "published": "2026-12-17T15:00:00.000Z",
+      "summary": "Recently, the AhnLab SEcurity intelligence Center (ASEC) identified instances of phishing emails being circulated that disguise themselves as requests for the designation of a shipping agent and port cost estimates. The email body provides ",
       "names": []
      },
      {
@@ -5886,8 +5962,8 @@
    "label": "Detection alerts and vendor coverage (worked out from the sources above)",
    "ok": true,
    "stale": false,
-   "checkedAt": "2026-12-27T22:56:10.914Z",
-   "lastOkAt": "2026-12-27T22:56:10.914Z",
+   "checkedAt": "2026-12-28T02:54:14.471Z",
+   "lastOkAt": "2026-12-28T02:54:14.471Z",
    "page": "https://www.microsoft.com/en-us/wdsi/threats/threat-search",
    "lastModified": "",
    "detail": "17 detection alerts · 9 threats: 3 Yes, 6 Unclear, 0 lookup failed, 0 queued · 43 KEV CVEs in 14 days · 216 changelog versions indexed (30 days)",
@@ -5907,7 +5983,7 @@
        "source": "The Hacker News",
        "published": "2026-12-21T17:56:57.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.130.0",
@@ -5923,7 +5999,7 @@
        "source": "The Hacker News",
        "published": "2026-12-21T17:56:57.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.117.0",
@@ -5939,7 +6015,7 @@
        "source": "The Hacker News",
        "published": "2026-12-18T17:45:31.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.117.0",
@@ -5955,7 +6031,7 @@
        "source": "The Hacker News",
        "published": "2026-12-21T17:56:57.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.117.0",
@@ -5971,7 +6047,7 @@
        "source": "The Hacker News",
        "published": "2026-12-18T17:45:31.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.117.0",
@@ -5987,7 +6063,7 @@
        "source": "The Hacker News",
        "published": "2026-12-21T17:56:57.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.110.0",
@@ -6003,7 +6079,7 @@
        "source": "The Hacker News",
        "published": "2026-12-18T17:45:31.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.110.0",
@@ -6019,7 +6095,7 @@
        "source": "The Hacker News",
        "published": "2026-12-18T17:45:31.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.109.0",
@@ -6035,7 +6111,7 @@
        "source": "The Hacker News",
        "published": "2026-12-21T17:56:57.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.85.0",
@@ -6051,7 +6127,7 @@
        "source": "The Hacker News",
        "published": "2026-12-18T17:45:31.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.84.0",
@@ -6067,7 +6143,7 @@
        "source": "The Hacker News",
        "published": "2026-12-18T17:45:31.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.78.0",
@@ -6083,7 +6159,7 @@
        "source": "The Hacker News",
        "published": "2026-12-18T17:45:31.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.78.0",
@@ -6099,7 +6175,7 @@
        "source": "The Hacker News",
        "published": "2026-12-18T17:45:31.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.74.0",
@@ -6115,7 +6191,7 @@
        "source": "The Hacker News",
        "published": "2026-12-18T17:45:31.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.72.0",
@@ -6131,7 +6207,7 @@
        "source": "The Hacker News",
        "published": "2026-12-18T17:45:31.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.37.0",
@@ -6147,7 +6223,7 @@
        "source": "The Hacker News",
        "published": "2026-12-16T15:16:11.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "version": "1.467.37.0",
@@ -6163,7 +6239,7 @@
        "source": "The Hacker News",
        "published": "2026-12-16T15:16:11.000Z"
       },
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      }
     ],
     "coverage": [
@@ -6201,7 +6277,7 @@
       "coverage": "Unclear",
       "detections": [],
       "basis": "Microsoft's malware encyclopedia answered with no entry for this family, and the last 30 days of the changelog have none. Defender may still detect it under another name.",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "threat": "SCADA",
@@ -6251,7 +6327,7 @@
       "coverage": "Unclear",
       "detections": [],
       "basis": "Microsoft's malware encyclopedia answered with no entry for this family, and the last 30 days of the changelog have none. Defender may still detect it under another name.",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "threat": "ARTEX",
@@ -6265,7 +6341,7 @@
        "Trojan:Win32/Artex.C!MTB"
       ],
       "basis": "In Defender's detection changelog: Trojan:Win32/Artex.C!MTB in security intelligence 1.467.37.0.",
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "threat": "CyberStrikeAI",
@@ -6279,7 +6355,7 @@
        "Behavior:Win32/CyberStrikeAI.A!nri"
       ],
       "basis": "In Defender's detection changelog: Behavior:Win32/CyberStrikeAI.A!nri in security intelligence 1.463.574.0.",
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      }
     ],
     "kev": [
@@ -6424,7 +6500,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
       "detections": [],
       "coverage": "No public MDE detection found",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2026-152070",
@@ -6437,7 +6513,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
       "detections": [],
       "coverage": "No public MDE detection found",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2026-152079",
@@ -6450,7 +6526,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
       "detections": [],
       "coverage": "No public MDE detection found",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2026-155111",
@@ -6541,7 +6617,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
       "detections": [],
       "coverage": "No public MDE detection found",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2022-26771",
@@ -6580,7 +6656,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
       "detections": [],
       "coverage": "No public MDE detection found",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2024-25608",
@@ -6593,7 +6669,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
       "detections": [],
       "coverage": "No public MDE detection found",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2024-3157",
@@ -6619,7 +6695,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
       "detections": [],
       "coverage": "No public MDE detection found",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2024-38474",
@@ -6632,7 +6708,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
       "detections": [],
       "coverage": "No public MDE detection found",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2025-29927",
@@ -6736,7 +6812,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
       "detections": [],
       "coverage": "No public MDE detection found",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2026-142383",
@@ -6749,7 +6825,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
       "detections": [],
       "coverage": "No public MDE detection found",
-      "checkedAt": "2026-12-26T23:44:10.174Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2026-145705",
@@ -6765,7 +6841,7 @@
        "Exploit:Python/CVE-2026-145705.FA!MTB"
       ],
       "coverage": "Detection found",
-      "checkedAt": "2026-12-27T22:56:10.914Z"
+      "checkedAt": "2026-12-28T02:54:14.471Z"
      },
      {
       "cve": "CVE-2026-41225",
@@ -6856,7 +6932,7 @@
      "blockchainpowered": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve2026142119": {
@@ -6958,43 +7034,43 @@
      "cve202438474": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve202425608": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve202437152": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve202345648": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve20220342": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve2026142383": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve2026131524": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve2026151754": {
@@ -7018,19 +7094,19 @@
      "cve2026152070": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve2026152079": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve2026146888": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "cve2026146879": {
@@ -7126,7 +7202,7 @@
      "threatsday": {
       "answered": true,
       "names": [],
-      "checkedAt": "2026-12-26T23:44:10.174Z",
+      "checkedAt": "2026-12-28T02:54:14.471Z",
       "v": 3
      },
      "mottadb": {
@@ -7144,9 +7220,9 @@
       "v": 3
      }
     },
-    "familyCount": 1714,
+    "familyCount": 1715,
     "indexedVersions": 216,
-    "indexedNames": 17681
+    "indexedNames": 17610
    }
   }
  }
